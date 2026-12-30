@@ -1,0 +1,3683 @@
+[
+  {
+    "case": "lidc_0001a",
+    "patient_id": "LIDC-IDRI-0001",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.179049373636438705059720603192",
+    "xml_file": "tcia-lidc-xml/185/069.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 9,
+    "vox_label1": 5428,
+    "vox_label2": 400,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0011a",
+    "patient_id": "LIDC-IDRI-0011",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.140253591510022414496468423138",
+    "xml_file": "tcia-lidc-xml/185/088.xml",
+    "shape_zyx": [
+      128,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7422,
+      0.7422
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 23,
+    "n_small_points": 23,
+    "vox_label1": 911,
+    "vox_label2": 2160,
+    "n_nodule_components": 7,
+    "issues": []
+  },
+  {
+    "case": "lidc_0034a",
+    "patient_id": "LIDC-IDRI-0034",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.338447145504282422142824032832",
+    "xml_file": "tcia-lidc-xml/185/133.xml",
+    "shape_zyx": [
+      265,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.6699,
+      0.6699
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 3,
+    "n_small_points": 17,
+    "vox_label1": 77,
+    "vox_label2": 1655,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0042a",
+    "patient_id": "LIDC-IDRI-0042",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.280125803152924778388346920341",
+    "xml_file": "tcia-lidc-xml/185/149.xml",
+    "shape_zyx": [
+      123,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 22,
+    "n_small_points": 106,
+    "vox_label1": 480,
+    "vox_label2": 5975,
+    "n_nodule_components": 7,
+    "issues": []
+  },
+  {
+    "case": "lidc_0048a",
+    "patient_id": "LIDC-IDRI-0048",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.250863365157630276148828903732",
+    "xml_file": "tcia-lidc-xml/185/161.xml",
+    "shape_zyx": [
+      297,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.9492,
+      0.9492
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 15,
+    "vox_label1": 787,
+    "vox_label2": 1024,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0054a",
+    "patient_id": "LIDC-IDRI-0054",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.174449669706458092793093760291",
+    "xml_file": "tcia-lidc-xml/185/172.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 27,
+    "vox_label1": 1403,
+    "vox_label2": 1799,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0057a",
+    "patient_id": "LIDC-IDRI-0057",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.252634638822000832774167856951",
+    "xml_file": "tcia-lidc-xml/185/178.xml",
+    "shape_zyx": [
+      245,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7305,
+      0.7305
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 0,
+    "vox_label1": 6242,
+    "vox_label2": 0,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0061a",
+    "patient_id": "LIDC-IDRI-0061",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.287966244644280690737019247886",
+    "xml_file": "tcia-lidc-xml/185/194.xml",
+    "shape_zyx": [
+      123,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.8203,
+      0.8203
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 19,
+    "n_small_points": 7,
+    "vox_label1": 13194,
+    "vox_label2": 20133,
+    "n_nodule_components": 5,
+    "issues": []
+  },
+  {
+    "case": "lidc_0066a",
+    "patient_id": "LIDC-IDRI-0066",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.430109407146633213496148200410",
+    "xml_file": "tcia-lidc-xml/185/203.xml",
+    "shape_zyx": [
+      733,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      0.5,
+      0.6367,
+      0.6367
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 11,
+    "n_small_points": 17,
+    "vox_label1": 6782,
+    "vox_label2": 3904,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0071a",
+    "patient_id": "LIDC-IDRI-0071",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.290410217650314119074833254861",
+    "xml_file": "tcia-lidc-xml/185/212.xml",
+    "shape_zyx": [
+      261,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.9102,
+      0.9102
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 0,
+    "n_small_points": 5,
+    "vox_label1": 0,
+    "vox_label2": 420,
+    "n_nodule_components": 0,
+    "issues": []
+  },
+  {
+    "case": "lidc_0074a",
+    "patient_id": "LIDC-IDRI-0074",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.339546614783708685476232944897",
+    "xml_file": "tcia-lidc-xml/185/218.xml",
+    "shape_zyx": [
+      109,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 3,
+    "n_small_points": 6,
+    "vox_label1": 1827,
+    "vox_label2": 336,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0091a",
+    "patient_id": "LIDC-IDRI-0091",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.134996872583497382954024478441",
+    "xml_file": "tcia-lidc-xml/185/251.xml",
+    "shape_zyx": [
+      197,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8594,
+      0.8594
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 17,
+    "n_small_points": 1,
+    "vox_label1": 1057,
+    "vox_label2": 0,
+    "n_nodule_components": 5,
+    "issues": []
+  },
+  {
+    "case": "lidc_0102a",
+    "patient_id": "LIDC-IDRI-0102",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.234400932423244218697302970157",
+    "xml_file": "tcia-lidc-xml/185/270.xml",
+    "shape_zyx": [
+      143,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.9766,
+      0.9766
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 3,
+    "n_small_points": 29,
+    "vox_label1": 34,
+    "vox_label2": 951,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0105a",
+    "patient_id": "LIDC-IDRI-0105",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.745109871503276594185453478952",
+    "xml_file": "tcia-lidc-xml/185/277.xml",
+    "shape_zyx": [
+      154,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.6641,
+      0.6641
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 3,
+    "n_small_points": 11,
+    "vox_label1": 34,
+    "vox_label2": 1880,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0107a",
+    "patient_id": "LIDC-IDRI-0107",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.696727502904070993160975844791",
+    "xml_file": "tcia-lidc-xml/185/280.xml",
+    "shape_zyx": [
+      136,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.0,
+      0.644,
+      0.644
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 6,
+    "n_small_points": 2,
+    "vox_label1": 274,
+    "vox_label2": 1952,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0110a",
+    "patient_id": "LIDC-IDRI-0110",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.311102747717834916358933873912",
+    "xml_file": "tcia-lidc-xml/157/162.xml",
+    "shape_zyx": [
+      125,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.7305,
+      0.7305
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 6,
+    "n_small_points": 14,
+    "vox_label1": 324,
+    "vox_label2": 259,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0112a",
+    "patient_id": "LIDC-IDRI-0112",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.313334055029671473836954456733",
+    "xml_file": "tcia-lidc-xml/185/288.xml",
+    "shape_zyx": [
+      123,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 6,
+    "vox_label1": 1009,
+    "vox_label2": 431,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0116a",
+    "patient_id": "LIDC-IDRI-0116",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.202811684116768680758082619196",
+    "xml_file": "tcia-lidc-xml/185/296.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.9766,
+      0.9766
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 5,
+    "n_small_points": 4,
+    "vox_label1": 1554,
+    "vox_label2": 721,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0118a",
+    "patient_id": "LIDC-IDRI-0118",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.129982010889624423230394257528",
+    "xml_file": "tcia-lidc-xml/185/299.xml",
+    "shape_zyx": [
+      265,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8828,
+      0.8828
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 16,
+    "n_small_points": 19,
+    "vox_label1": 314,
+    "vox_label2": 2135,
+    "n_nodule_components": 5,
+    "issues": []
+  },
+  {
+    "case": "lidc_0128a",
+    "patient_id": "LIDC-IDRI-0128",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.241717018262666382493757419144",
+    "xml_file": "tcia-lidc-xml/186/015.xml",
+    "shape_zyx": [
+      257,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8516,
+      0.8516
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 8,
+    "n_small_points": 23,
+    "vox_label1": 767,
+    "vox_label2": 1950,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0131a",
+    "patient_id": "LIDC-IDRI-0131",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.975426625618184773401026809852",
+    "xml_file": "tcia-lidc-xml/186/021.xml",
+    "shape_zyx": [
+      197,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 2,
+    "vox_label1": 452,
+    "vox_label2": 661,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0134a",
+    "patient_id": "LIDC-IDRI-0134",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.102962801900681595502684962582",
+    "xml_file": "tcia-lidc-xml/186/027.xml",
+    "shape_zyx": [
+      118,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.705,
+      0.705
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 9,
+    "n_small_points": 2,
+    "vox_label1": 769,
+    "vox_label2": 423,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0136a",
+    "patient_id": "LIDC-IDRI-0136",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.207201727479884428632451006739",
+    "xml_file": "tcia-lidc-xml/157/165.xml",
+    "shape_zyx": [
+      153,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.8359,
+      0.8359
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 21,
+    "n_small_points": 100,
+    "vox_label1": 830,
+    "vox_label2": 3461,
+    "n_nodule_components": 9,
+    "issues": []
+  },
+  {
+    "case": "lidc_0137a",
+    "patient_id": "LIDC-IDRI-0137",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.970428941353693253759289796610",
+    "xml_file": "tcia-lidc-xml/186/031.xml",
+    "shape_zyx": [
+      145,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 10,
+    "n_small_points": 4,
+    "vox_label1": 3103,
+    "vox_label2": 88,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0139a",
+    "patient_id": "LIDC-IDRI-0139",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.481278873893653517789960724156",
+    "xml_file": "tcia-lidc-xml/186/035.xml",
+    "shape_zyx": [
+      114,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 9,
+    "n_small_points": 2,
+    "vox_label1": 16561,
+    "vox_label2": 906,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0145a",
+    "patient_id": "LIDC-IDRI-0145",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.333145094436144085379032922488",
+    "xml_file": "tcia-lidc-xml/186/048.xml",
+    "shape_zyx": [
+      139,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 6,
+    "n_small_points": 6,
+    "vox_label1": 217,
+    "vox_label2": 878,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0151a",
+    "patient_id": "LIDC-IDRI-0151",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.453946099750629491201946672998",
+    "xml_file": "tcia-lidc-xml/157/167.xml",
+    "shape_zyx": [
+      111,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.5742,
+      0.5742
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 3,
+    "n_small_points": 3,
+    "vox_label1": 308,
+    "vox_label2": 182,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0007a",
+    "patient_id": "LIDC-IDRI-0007",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.272348349298439120568330857680",
+    "xml_file": "tcia-lidc-xml/185/081.xml",
+    "shape_zyx": [
+      145,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 5,
+    "n_small_points": 0,
+    "vox_label1": 5110,
+    "vox_label2": 5473,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0008a",
+    "patient_id": "LIDC-IDRI-0008",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.774060103415303828812229821954",
+    "xml_file": "tcia-lidc-xml/185/082.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 6,
+    "vox_label1": 137,
+    "vox_label2": 142,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0009a",
+    "patient_id": "LIDC-IDRI-0009",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.286061375572911414226912429210",
+    "xml_file": "tcia-lidc-xml/185/085.xml",
+    "shape_zyx": [
+      256,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 2,
+    "n_small_points": 17,
+    "vox_label1": 0,
+    "vox_label2": 2905,
+    "n_nodule_components": 0,
+    "issues": []
+  },
+  {
+    "case": "lidc_0012a",
+    "patient_id": "LIDC-IDRI-0012",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.328789598898469177563438457842",
+    "xml_file": "tcia-lidc-xml/185/089.xml",
+    "shape_zyx": [
+      128,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7422,
+      0.7422
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 36,
+    "n_small_points": 21,
+    "vox_label1": 1365,
+    "vox_label2": 1521,
+    "n_nodule_components": 10,
+    "issues": []
+  },
+  {
+    "case": "lidc_0021a",
+    "patient_id": "LIDC-IDRI-0021",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.188265424231150847356515802868",
+    "xml_file": "tcia-lidc-xml/185/107.xml",
+    "shape_zyx": [
+      149,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7422,
+      0.7422
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 6,
+    "n_small_points": 2,
+    "vox_label1": 249,
+    "vox_label2": 2482,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0022a",
+    "patient_id": "LIDC-IDRI-0022",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.296863826932699509516219450076",
+    "xml_file": "tcia-lidc-xml/185/110.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 1,
+    "n_small_points": 9,
+    "vox_label1": 0,
+    "vox_label2": 23239,
+    "n_nodule_components": 0,
+    "issues": []
+  },
+  {
+    "case": "lidc_0023a",
+    "patient_id": "LIDC-IDRI-0023",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.487745546557477250336016826588",
+    "xml_file": "tcia-lidc-xml/185/111.xml",
+    "shape_zyx": [
+      137,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7422,
+      0.7422
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 4,
+    "vox_label1": 5030,
+    "vox_label2": 94,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0028a",
+    "patient_id": "LIDC-IDRI-0028",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.203741923654363010377298352671",
+    "xml_file": "tcia-lidc-xml/185/121.xml",
+    "shape_zyx": [
+      141,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.6641,
+      0.6641
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 0,
+    "n_small_points": 4,
+    "vox_label1": 0,
+    "vox_label2": 111,
+    "n_nodule_components": 0,
+    "issues": []
+  },
+  {
+    "case": "lidc_0031a",
+    "patient_id": "LIDC-IDRI-0031",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.124663713663969377020085460568",
+    "xml_file": "tcia-lidc-xml/185/127.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.8594,
+      0.8594
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 14,
+    "n_small_points": 18,
+    "vox_label1": 1349,
+    "vox_label2": 1364,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0032a",
+    "patient_id": "LIDC-IDRI-0032",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.803808126682275425758092691689",
+    "xml_file": "tcia-lidc-xml/185/129.xml",
+    "shape_zyx": [
+      249,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.9629,
+      0.9629
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 0,
+    "n_small_points": 5,
+    "vox_label1": 0,
+    "vox_label2": 328,
+    "n_nodule_components": 0,
+    "issues": []
+  },
+  {
+    "case": "lidc_0036a",
+    "patient_id": "LIDC-IDRI-0036",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.177685820605315926524514718990",
+    "xml_file": "tcia-lidc-xml/185/136.xml",
+    "shape_zyx": [
+      273,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7402,
+      0.7402
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 5,
+    "n_small_points": 16,
+    "vox_label1": 424,
+    "vox_label2": 1462,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0047a",
+    "patient_id": "LIDC-IDRI-0047",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.338114620394879648539943280992",
+    "xml_file": "tcia-lidc-xml/185/159.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 2,
+    "vox_label1": 625,
+    "vox_label2": 116,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0055a",
+    "patient_id": "LIDC-IDRI-0055",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.214252223927572015414741039150",
+    "xml_file": "tcia-lidc-xml/185/174.xml",
+    "shape_zyx": [
+      139,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 20,
+    "n_small_points": 11,
+    "vox_label1": 1398,
+    "vox_label2": 900,
+    "n_nodule_components": 6,
+    "issues": []
+  },
+  {
+    "case": "lidc_0056a",
+    "patient_id": "LIDC-IDRI-0056",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.161067514225109999586362698069",
+    "xml_file": "tcia-lidc-xml/185/177.xml",
+    "shape_zyx": [
+      245,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8262,
+      0.8262
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 10,
+    "n_small_points": 7,
+    "vox_label1": 665,
+    "vox_label2": 366,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0058a",
+    "patient_id": "LIDC-IDRI-0058",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.323408652979949774528873200770",
+    "xml_file": "tcia-lidc-xml/185/188.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 9,
+    "n_small_points": 4,
+    "vox_label1": 7539,
+    "vox_label2": 309,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0062a",
+    "patient_id": "LIDC-IDRI-0062",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.210426531621179400035178209430",
+    "xml_file": "tcia-lidc-xml/185/195.xml",
+    "shape_zyx": [
+      117,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 0,
+    "n_small_points": 4,
+    "vox_label1": 0,
+    "vox_label2": 137,
+    "n_nodule_components": 0,
+    "issues": []
+  },
+  {
+    "case": "lidc_0063a",
+    "patient_id": "LIDC-IDRI-0063",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.272190966764020277652079081128",
+    "xml_file": "tcia-lidc-xml/185/197.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 10,
+    "n_small_points": 12,
+    "vox_label1": 710,
+    "vox_label2": 1006,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0065a",
+    "patient_id": "LIDC-IDRI-0065",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.163217526257871051722166468085",
+    "xml_file": "tcia-lidc-xml/185/201.xml",
+    "shape_zyx": [
+      237,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8711,
+      0.8711
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 2,
+    "n_small_points": 13,
+    "vox_label1": 38,
+    "vox_label2": 635,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0068a",
+    "patient_id": "LIDC-IDRI-0068",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.187108608022306504546286626125",
+    "xml_file": "tcia-lidc-xml/185/208.xml",
+    "shape_zyx": [
+      261,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.6836,
+      0.6836
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 22,
+    "n_small_points": 5,
+    "vox_label1": 2831,
+    "vox_label2": 253,
+    "n_nodule_components": 6,
+    "issues": []
+  },
+  {
+    "case": "lidc_0069a",
+    "patient_id": "LIDC-IDRI-0069",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.131939324905446238286154504249",
+    "xml_file": "tcia-lidc-xml/157/159.xml",
+    "shape_zyx": [
+      136,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.0,
+      0.741,
+      0.741
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 9,
+    "n_small_points": 5,
+    "vox_label1": 2150,
+    "vox_label2": 631,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0076a",
+    "patient_id": "LIDC-IDRI-0076",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.479402560265137632920333093071",
+    "xml_file": "tcia-lidc-xml/185/223.xml",
+    "shape_zyx": [
+      297,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7871,
+      0.7871
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 8,
+    "n_small_points": 8,
+    "vox_label1": 566,
+    "vox_label2": 505,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0083a",
+    "patient_id": "LIDC-IDRI-0083",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.204287915902811325371247860532",
+    "xml_file": "tcia-lidc-xml/185/234.xml",
+    "shape_zyx": [
+      218,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8203,
+      0.8203
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 3,
+    "vox_label1": 179,
+    "vox_label2": 184,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0088a",
+    "patient_id": "LIDC-IDRI-0088",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.113679818447732724990336702075",
+    "xml_file": "tcia-lidc-xml/185/245.xml",
+    "shape_zyx": [
+      241,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.6094,
+      0.6094
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 10,
+    "n_small_points": 6,
+    "vox_label1": 462,
+    "vox_label2": 784,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0100a",
+    "patient_id": "LIDC-IDRI-0100",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.622243923620914676263059698181",
+    "xml_file": "tcia-lidc-xml/185/268.xml",
+    "shape_zyx": [
+      269,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.877,
+      0.877
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 0,
+    "n_small_points": 2,
+    "vox_label1": 0,
+    "vox_label2": 113,
+    "n_nodule_components": 0,
+    "issues": []
+  },
+  {
+    "case": "lidc_0101a",
+    "patient_id": "LIDC-IDRI-0101",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.340202188094259402036602717327",
+    "xml_file": "161-resubmitted-correction-3-9-12.xml",
+    "shape_zyx": [
+      150,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.627,
+      0.627
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 2,
+    "n_small_points": 19,
+    "vox_label1": 62,
+    "vox_label2": 539,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0115a",
+    "patient_id": "LIDC-IDRI-0115",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.166112018536246672777968137997",
+    "xml_file": "tcia-lidc-xml/157/163.xml",
+    "shape_zyx": [
+      112,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.573,
+      0.573
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 0,
+    "vox_label1": 2583,
+    "vox_label2": 0,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0120a",
+    "patient_id": "LIDC-IDRI-0120",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.254254303842550572473665729969",
+    "xml_file": "tcia-lidc-xml/186/003.xml",
+    "shape_zyx": [
+      183,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.0,
+      0.946,
+      0.946
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 10,
+    "n_small_points": 10,
+    "vox_label1": 2650,
+    "vox_label2": 274,
+    "n_nodule_components": 4,
+    "issues": []
+  },
+  {
+    "case": "lidc_0124a",
+    "patient_id": "LIDC-IDRI-0124",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.112767175295249119452142211437",
+    "xml_file": "tcia-lidc-xml/186/009.xml",
+    "shape_zyx": [
+      117,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 35,
+    "n_small_points": 117,
+    "vox_label1": 721,
+    "vox_label2": 5505,
+    "n_nodule_components": 9,
+    "issues": []
+  },
+  {
+    "case": "lidc_0129a",
+    "patient_id": "LIDC-IDRI-0129",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.176030616406569931557298712518",
+    "xml_file": "tcia-lidc-xml/186/017.xml",
+    "shape_zyx": [
+      253,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7422,
+      0.7422
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 48,
+    "n_small_points": 22,
+    "vox_label1": 4229,
+    "vox_label2": 2050,
+    "n_nodule_components": 13,
+    "issues": []
+  },
+  {
+    "case": "lidc_0135a",
+    "patient_id": "LIDC-IDRI-0135",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.294120933998772507043263238704",
+    "xml_file": "tcia-lidc-xml/186/028.xml",
+    "shape_zyx": [
+      127,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.8594,
+      0.8594
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 19,
+    "n_small_points": 12,
+    "vox_label1": 484,
+    "vox_label2": 314,
+    "n_nodule_components": 6,
+    "issues": []
+  },
+  {
+    "case": "lidc_0003a",
+    "patient_id": "LIDC-IDRI-0003",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.170706757615202213033480003264",
+    "xml_file": "tcia-lidc-xml/185/072.xml",
+    "shape_zyx": [
+      140,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.8203,
+      0.8203
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 13,
+    "n_small_points": 0,
+    "vox_label1": 4206,
+    "vox_label2": 0,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0010a",
+    "patient_id": "LIDC-IDRI-0010",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.416701701108520592702405866796",
+    "xml_file": "tcia-lidc-xml/185/086.xml",
+    "shape_zyx": [
+      277,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8789,
+      0.8789
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 9,
+    "vox_label1": 230,
+    "vox_label2": 814,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0014a",
+    "patient_id": "LIDC-IDRI-0014",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.747803439040091794717626507402",
+    "xml_file": "tcia-lidc-xml/185/094.xml",
+    "shape_zyx": [
+      114,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.6641,
+      0.6641
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 7,
+    "vox_label1": 1342,
+    "vox_label2": 290,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0019a",
+    "patient_id": "LIDC-IDRI-0019",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.330425234131526435132846006585",
+    "xml_file": "tcia-lidc-xml/185/103.xml",
+    "shape_zyx": [
+      305,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8066,
+      0.8066
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 2,
+    "n_small_points": 4,
+    "vox_label1": 4592,
+    "vox_label2": 435,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0020a",
+    "patient_id": "LIDC-IDRI-0020",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.315214756157389122376518747372",
+    "xml_file": "tcia-lidc-xml/185/106.xml",
+    "shape_zyx": [
+      225,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8281,
+      0.8281
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 5,
+    "n_small_points": 6,
+    "vox_label1": 136,
+    "vox_label2": 13412,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0025a",
+    "patient_id": "LIDC-IDRI-0025",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.564534197011295112247542153557",
+    "xml_file": "tcia-lidc-xml/185/115.xml",
+    "shape_zyx": [
+      265,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.9434,
+      0.9434
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 1,
+    "n_small_points": 4,
+    "vox_label1": 0,
+    "vox_label2": 967,
+    "n_nodule_components": 0,
+    "issues": []
+  },
+  {
+    "case": "lidc_0026a",
+    "patient_id": "LIDC-IDRI-0026",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.101228986346984399347858840086",
+    "xml_file": "tcia-lidc-xml/185/117.xml",
+    "shape_zyx": [
+      257,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7871,
+      0.7871
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 3,
+    "n_small_points": 72,
+    "vox_label1": 31,
+    "vox_label2": 5144,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0029a",
+    "patient_id": "LIDC-IDRI-0029",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.264090899378396711987322794314",
+    "xml_file": "tcia-lidc-xml/185/123.xml",
+    "shape_zyx": [
+      273,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8789,
+      0.8789
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 1,
+    "n_small_points": 10,
+    "vox_label1": 0,
+    "vox_label2": 15756,
+    "n_nodule_components": 0,
+    "issues": []
+  },
+  {
+    "case": "lidc_0041a",
+    "patient_id": "LIDC-IDRI-0041",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.138813197521718693188313387015",
+    "xml_file": "tcia-lidc-xml/185/147.xml",
+    "shape_zyx": [
+      149,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.8203,
+      0.8203
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 10,
+    "vox_label1": 1685,
+    "vox_label2": 824,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0049a",
+    "patient_id": "LIDC-IDRI-0049",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.239358021703233250639913775427",
+    "xml_file": "tcia-lidc-xml/185/163.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.6445,
+      0.6445
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 39,
+    "n_small_points": 65,
+    "vox_label1": 1223,
+    "vox_label2": 6842,
+    "n_nodule_components": 12,
+    "issues": []
+  },
+  {
+    "case": "lidc_0053a",
+    "patient_id": "LIDC-IDRI-0053",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.300136985030081433029390459071",
+    "xml_file": "tcia-lidc-xml/185/171.xml",
+    "shape_zyx": [
+      111,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 8,
+    "n_small_points": 4,
+    "vox_label1": 5335,
+    "vox_label2": 206,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0067a",
+    "patient_id": "LIDC-IDRI-0067",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.228511122591230092662900221600",
+    "xml_file": "tcia-lidc-xml/185/205.xml",
+    "shape_zyx": [
+      244,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 14,
+    "n_small_points": 21,
+    "vox_label1": 991,
+    "vox_label2": 1114,
+    "n_nodule_components": 4,
+    "issues": []
+  },
+  {
+    "case": "lidc_0075a",
+    "patient_id": "LIDC-IDRI-0075",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.177086402277715068525592995222",
+    "xml_file": "tcia-lidc-xml/185/220.xml",
+    "shape_zyx": [
+      257,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.9219,
+      0.9219
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 9,
+    "n_small_points": 7,
+    "vox_label1": 8798,
+    "vox_label2": 2306,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0085a",
+    "patient_id": "LIDC-IDRI-0085",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.156990013635454707781600846659",
+    "xml_file": "tcia-lidc-xml/185/238.xml",
+    "shape_zyx": [
+      267,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8047,
+      0.8047
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 5,
+    "n_small_points": 14,
+    "vox_label1": 60,
+    "vox_label2": 1270,
+    "n_nodule_components": 1,
+    "issues": [
+      "serie irregular/truncada: 268 cortes DICOM para 267 cortes de imagen; 1 cortes DICOM no mapeados, 0 cortes de imagen sin corte DICOM exacto"
+    ]
+  },
+  {
+    "case": "lidc_0086a",
+    "patient_id": "LIDC-IDRI-0086",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.145580766024236783540879444879",
+    "xml_file": "tcia-lidc-xml/185/240.xml",
+    "shape_zyx": [
+      246,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.5,
+      0.7402,
+      0.7402
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 2,
+    "n_small_points": 14,
+    "vox_label1": 98,
+    "vox_label2": 967,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0090a",
+    "patient_id": "LIDC-IDRI-0090",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.733642690503782454656013446707",
+    "xml_file": "tcia-lidc-xml/185/248.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 9,
+    "vox_label1": 78,
+    "vox_label2": 328,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0094a",
+    "patient_id": "LIDC-IDRI-0094",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.143622857676008763729469324839",
+    "xml_file": "tcia-lidc-xml/185/255.xml",
+    "shape_zyx": [
+      385,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.0,
+      0.7363,
+      0.7363
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 0,
+    "vox_label1": 6845,
+    "vox_label2": 0,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0096a",
+    "patient_id": "LIDC-IDRI-0096",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.310548927038333190233889983845",
+    "xml_file": "tcia-lidc-xml/185/259.xml",
+    "shape_zyx": [
+      127,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 3,
+    "n_small_points": 7,
+    "vox_label1": 218,
+    "vox_label2": 431,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0098a",
+    "patient_id": "LIDC-IDRI-0098",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.286524966129599998397777745271",
+    "xml_file": "tcia-lidc-xml/185/263.xml",
+    "shape_zyx": [
+      104,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.6367,
+      0.6367
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 3,
+    "n_small_points": 6,
+    "vox_label1": 472,
+    "vox_label2": 157,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0103a",
+    "patient_id": "LIDC-IDRI-0103",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.266485463235825902797310439568",
+    "xml_file": "tcia-lidc-xml/185/272.xml",
+    "shape_zyx": [
+      111,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.6328,
+      0.6328
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 5,
+    "n_small_points": 3,
+    "vox_label1": 82,
+    "vox_label2": 596,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0104a",
+    "patient_id": "LIDC-IDRI-0104",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.130794651720796841292503408531",
+    "xml_file": "tcia-lidc-xml/185/275.xml",
+    "shape_zyx": [
+      105,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.644,
+      0.644
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 13,
+    "vox_label1": 1362,
+    "vox_label2": 390,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0111a",
+    "patient_id": "LIDC-IDRI-0111",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.257383535269991165447822992959",
+    "xml_file": "tcia-lidc-xml/185/287.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 18,
+    "n_small_points": 30,
+    "vox_label1": 4316,
+    "vox_label2": 4245,
+    "n_nodule_components": 4,
+    "issues": []
+  },
+  {
+    "case": "lidc_0113a",
+    "patient_id": "LIDC-IDRI-0113",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.336225579776978874775723463327",
+    "xml_file": "tcia-lidc-xml/185/291.xml",
+    "shape_zyx": [
+      145,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.8203,
+      0.8203
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 3,
+    "n_small_points": 5,
+    "vox_label1": 98,
+    "vox_label2": 133,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0121a",
+    "patient_id": "LIDC-IDRI-0121",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.225515255547637437801620523312",
+    "xml_file": "tcia-lidc-xml/186/004.xml",
+    "shape_zyx": [
+      277,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.918,
+      0.918
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 8,
+    "n_small_points": 13,
+    "vox_label1": 1854,
+    "vox_label2": 836,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0138a",
+    "patient_id": "LIDC-IDRI-0138",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.104780906131535625872840889059",
+    "xml_file": "tcia-lidc-xml/186/034.xml",
+    "shape_zyx": [
+      273,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8789,
+      0.8789
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 1,
+    "n_small_points": 5,
+    "vox_label1": 0,
+    "vox_label2": 13013,
+    "n_nodule_components": 0,
+    "issues": []
+  },
+  {
+    "case": "lidc_0149a",
+    "patient_id": "LIDC-IDRI-0149",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.225154811831720426832024114593",
+    "xml_file": "tcia-lidc-xml/186/056.xml",
+    "shape_zyx": [
+      143,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 16,
+    "n_small_points": 58,
+    "vox_label1": 230,
+    "vox_label2": 3972,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0153a",
+    "patient_id": "LIDC-IDRI-0153",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.183924380327950237519832859527",
+    "xml_file": "tcia-lidc-xml/186/063.xml",
+    "shape_zyx": [
+      139,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.8984,
+      0.8984
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 6,
+    "n_small_points": 8,
+    "vox_label1": 2030,
+    "vox_label2": 208,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0155a",
+    "patient_id": "LIDC-IDRI-0155",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.238042459915048190592571019348",
+    "xml_file": "tcia-lidc-xml/186/065.xml",
+    "shape_zyx": [
+      238,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 2,
+    "n_small_points": 5,
+    "vox_label1": 66,
+    "vox_label2": 329,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0158a",
+    "patient_id": "LIDC-IDRI-0158",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.244204120220889433826451158706",
+    "xml_file": "tcia-lidc-xml/186/071.xml",
+    "shape_zyx": [
+      251,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8086,
+      0.8086
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 10,
+    "n_small_points": 17,
+    "vox_label1": 523,
+    "vox_label2": 2742,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0161a",
+    "patient_id": "LIDC-IDRI-0161",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.189483585244687808087477024767",
+    "xml_file": "tcia-lidc-xml/186/078.xml",
+    "shape_zyx": [
+      251,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8203,
+      0.8203
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 10,
+    "n_small_points": 76,
+    "vox_label1": 623,
+    "vox_label2": 6110,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0002a",
+    "patient_id": "LIDC-IDRI-0002",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.619372068417051974713149104919",
+    "xml_file": "tcia-lidc-xml/185/071.xml",
+    "shape_zyx": [
+      261,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.6816,
+      0.6816
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 2,
+    "n_small_points": 26,
+    "vox_label1": 8694,
+    "vox_label2": 2777,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0013a",
+    "patient_id": "LIDC-IDRI-0013",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.174907798609768549012640380786",
+    "xml_file": "tcia-lidc-xml/185/092.xml",
+    "shape_zyx": [
+      125,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.5859,
+      0.5859
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 10,
+    "n_small_points": 61,
+    "vox_label1": 2595,
+    "vox_label2": 5152,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0015a",
+    "patient_id": "LIDC-IDRI-0015",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.227962600322799211676960828223",
+    "xml_file": "tcia-lidc-xml/185/096.xml",
+    "shape_zyx": [
+      209,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.6934,
+      0.6934
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 3,
+    "vox_label1": 5307,
+    "vox_label2": 268,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0016a",
+    "patient_id": "LIDC-IDRI-0016",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.153536305742006952753134773630",
+    "xml_file": "tcia-lidc-xml/185/098.xml",
+    "shape_zyx": [
+      141,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.5859,
+      0.5859
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 21,
+    "n_small_points": 24,
+    "vox_label1": 4072,
+    "vox_label2": 1854,
+    "n_nodule_components": 5,
+    "issues": []
+  },
+  {
+    "case": "lidc_0017a",
+    "patient_id": "LIDC-IDRI-0017",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.108231420525711026834210228428",
+    "xml_file": "tcia-lidc-xml/185/100.xml",
+    "shape_zyx": [
+      238,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7285,
+      0.7285
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 0,
+    "vox_label1": 179,
+    "vox_label2": 0,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0027a",
+    "patient_id": "LIDC-IDRI-0027",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.183843376225716802567192412456",
+    "xml_file": "tcia-lidc-xml/185/118.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.8594,
+      0.8594
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 19,
+    "n_small_points": 12,
+    "vox_label1": 676,
+    "vox_label2": 526,
+    "n_nodule_components": 6,
+    "issues": []
+  },
+  {
+    "case": "lidc_0038a",
+    "patient_id": "LIDC-IDRI-0038",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.117383608379722740629083782428",
+    "xml_file": "tcia-lidc-xml/185/140.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.6641,
+      0.6641
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 1,
+    "n_small_points": 2,
+    "vox_label1": 0,
+    "vox_label2": 528,
+    "n_nodule_components": 0,
+    "issues": []
+  },
+  {
+    "case": "lidc_0039a",
+    "patient_id": "LIDC-IDRI-0039",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.332829333783605240302521201463",
+    "xml_file": "tcia-lidc-xml/185/143.xml",
+    "shape_zyx": [
+      281,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8164,
+      0.8164
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 20,
+    "n_small_points": 1,
+    "vox_label1": 756,
+    "vox_label2": 145,
+    "n_nodule_components": 5,
+    "issues": []
+  },
+  {
+    "case": "lidc_0040a",
+    "patient_id": "LIDC-IDRI-0040",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.272961322147784625028175033640",
+    "xml_file": "tcia-lidc-xml/185/144.xml",
+    "shape_zyx": [
+      121,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.6641,
+      0.6641
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 14,
+    "vox_label1": 94,
+    "vox_label2": 2127,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0043a",
+    "patient_id": "LIDC-IDRI-0043",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.503980049263254396021509831276",
+    "xml_file": "tcia-lidc-xml/185/150.xml",
+    "shape_zyx": [
+      113,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7422,
+      0.7422
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 10,
+    "n_small_points": 4,
+    "vox_label1": 2751,
+    "vox_label2": 126,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0045a",
+    "patient_id": "LIDC-IDRI-0045",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.910435939545691201820711078950",
+    "xml_file": "tcia-lidc-xml/185/154.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.6641,
+      0.6641
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 33,
+    "n_small_points": 36,
+    "vox_label1": 3436,
+    "vox_label2": 7931,
+    "n_nodule_components": 8,
+    "issues": []
+  },
+  {
+    "case": "lidc_0046a",
+    "patient_id": "LIDC-IDRI-0046",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.122914038048856168343065566972",
+    "xml_file": "tcia-lidc-xml/185/156.xml",
+    "shape_zyx": [
+      128,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7422,
+      0.7422
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 21,
+    "n_small_points": 92,
+    "vox_label1": 527,
+    "vox_label2": 3619,
+    "n_nodule_components": 6,
+    "issues": []
+  },
+  {
+    "case": "lidc_0050a",
+    "patient_id": "LIDC-IDRI-0050",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.183982839679953938397312236359",
+    "xml_file": "tcia-lidc-xml/185/165.xml",
+    "shape_zyx": [
+      139,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 0,
+    "vox_label1": 5017,
+    "vox_label2": 0,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0051a",
+    "patient_id": "LIDC-IDRI-0051",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.779493719385047675154892222907",
+    "xml_file": "tcia-lidc-xml/185/167.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.9375,
+      0.9375
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 9,
+    "n_small_points": 27,
+    "vox_label1": 1136,
+    "vox_label2": 1111,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0052a",
+    "patient_id": "LIDC-IDRI-0052",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.126631670596873065041988320084",
+    "xml_file": "tcia-lidc-xml/185/169.xml",
+    "shape_zyx": [
+      272,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7422,
+      0.7422
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 8,
+    "n_small_points": 0,
+    "vox_label1": 2866,
+    "vox_label2": 0,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0072a",
+    "patient_id": "LIDC-IDRI-0072",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.153985109349433321657655488650",
+    "xml_file": "tcia-lidc-xml/185/215.xml",
+    "shape_zyx": [
+      305,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7324,
+      0.7324
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 3,
+    "n_small_points": 7,
+    "vox_label1": 12014,
+    "vox_label2": 428,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0080a",
+    "patient_id": "LIDC-IDRI-0080",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.613212850444255764524630781782",
+    "xml_file": "tcia-lidc-xml/185/228.xml",
+    "shape_zyx": [
+      257,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 14,
+    "vox_label1": 12811,
+    "vox_label2": 1008,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0081a",
+    "patient_id": "LIDC-IDRI-0081",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.172243743899615313644757844726",
+    "xml_file": "tcia-lidc-xml/185/231.xml",
+    "shape_zyx": [
+      126,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.8594,
+      0.8594
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 7,
+    "vox_label1": 2108,
+    "vox_label2": 168,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0089a",
+    "patient_id": "LIDC-IDRI-0089",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.146987333806092287055399155268",
+    "xml_file": "tcia-lidc-xml/185/246.xml",
+    "shape_zyx": [
+      147,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.8203,
+      0.8203
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 0,
+    "vox_label1": 5131,
+    "vox_label2": 0,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0099a",
+    "patient_id": "LIDC-IDRI-0099",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.931383239747372227838946053237",
+    "xml_file": "tcia-lidc-xml/185/266.xml",
+    "shape_zyx": [
+      194,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 9,
+    "n_small_points": 10,
+    "vox_label1": 341,
+    "vox_label2": 3156,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0114a",
+    "patient_id": "LIDC-IDRI-0114",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.105495028985881418176186711228",
+    "xml_file": "tcia-lidc-xml/185/293.xml",
+    "shape_zyx": [
+      214,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8789,
+      0.8789
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 0,
+    "vox_label1": 562,
+    "vox_label2": 114,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0123a",
+    "patient_id": "LIDC-IDRI-0123",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.103115201714075993579787468219",
+    "xml_file": "tcia-lidc-xml/186/007.xml",
+    "shape_zyx": [
+      219,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8594,
+      0.8594
+    ],
+    "in_plane_match": true,
+    "z_span": 19.25,
+    "num_readers": 4,
+    "n_contour_marks": 2,
+    "n_small_points": 5,
+    "vox_label1": 100,
+    "vox_label2": 204,
+    "n_nodule_components": 1,
+    "issues": [
+      "serie irregular/truncada: 236 cortes DICOM para 219 cortes de imagen; 17 cortes DICOM no mapeados, 0 cortes de imagen sin corte DICOM exacto"
+    ]
+  },
+  {
+    "case": "lidc_0132a",
+    "patient_id": "LIDC-IDRI-0132",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.151647338241909635299641922057",
+    "xml_file": "tcia-lidc-xml/157/164.xml",
+    "shape_zyx": [
+      127,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.5371,
+      0.5371
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 12,
+    "n_small_points": 18,
+    "vox_label1": 3713,
+    "vox_label2": 5682,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0133a",
+    "patient_id": "LIDC-IDRI-0133",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.133378195429627807109985347209",
+    "xml_file": "tcia-lidc-xml/186/024.xml",
+    "shape_zyx": [
+      238,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7422,
+      0.7422
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 0,
+    "vox_label1": 3270,
+    "vox_label2": 0,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0141a",
+    "patient_id": "LIDC-IDRI-0141",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.267957701183569638795986183786",
+    "xml_file": "tcia-lidc-xml/186/039.xml",
+    "shape_zyx": [
+      368,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.0,
+      0.623,
+      0.623
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 16,
+    "n_small_points": 6,
+    "vox_label1": 20840,
+    "vox_label2": 1438,
+    "n_nodule_components": 4,
+    "issues": []
+  },
+  {
+    "case": "lidc_0142a",
+    "patient_id": "LIDC-IDRI-0142",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.233433352108264931671753343044",
+    "xml_file": "tcia-lidc-xml/186/042.xml",
+    "shape_zyx": [
+      333,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.0,
+      0.7754,
+      0.7754
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 13,
+    "n_small_points": 6,
+    "vox_label1": 923,
+    "vox_label2": 801,
+    "n_nodule_components": 4,
+    "issues": []
+  },
+  {
+    "case": "lidc_0143a",
+    "patient_id": "LIDC-IDRI-0143",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.314836406260772370397541392345",
+    "xml_file": "tcia-lidc-xml/186/044.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.6641,
+      0.6641
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 0,
+    "n_small_points": 5,
+    "vox_label1": 0,
+    "vox_label2": 260,
+    "n_nodule_components": 0,
+    "issues": []
+  },
+  {
+    "case": "lidc_0146a",
+    "patient_id": "LIDC-IDRI-0146",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.410251741986998833890312367579",
+    "xml_file": "tcia-lidc-xml/186/049.xml",
+    "shape_zyx": [
+      309,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.918,
+      0.918
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 0,
+    "vox_label1": 1405,
+    "vox_label2": 0,
+    "n_nodule_components": 1,
+    "issues": [
+      "serie irregular/truncada: 310 cortes DICOM para 309 cortes de imagen; 1 cortes DICOM no mapeados, 0 cortes de imagen sin corte DICOM exacto"
+    ]
+  },
+  {
+    "case": "lidc_0152a",
+    "patient_id": "LIDC-IDRI-0152",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.724562063158320418413995627171",
+    "xml_file": "tcia-lidc-xml/186/061.xml",
+    "shape_zyx": [
+      135,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 0,
+    "vox_label1": 275,
+    "vox_label2": 0,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0162a",
+    "patient_id": "LIDC-IDRI-0162",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.837810280808122125183730411210",
+    "xml_file": "tcia-lidc-xml/186/079.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 5,
+    "n_small_points": 14,
+    "vox_label1": 354,
+    "vox_label2": 985,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0006a",
+    "patient_id": "LIDC-IDRI-0006",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.132817748896065918417924920957",
+    "xml_file": "tcia-lidc-xml/185/078.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.625,
+      0.625
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 8,
+    "n_small_points": 25,
+    "vox_label1": 210,
+    "vox_label2": 5007,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0024a",
+    "patient_id": "LIDC-IDRI-0024",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.206028343897359374907954580114",
+    "xml_file": "tcia-lidc-xml/185/113.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 12,
+    "n_small_points": 4,
+    "vox_label1": 1055,
+    "vox_label2": 71,
+    "n_nodule_components": 4,
+    "issues": []
+  },
+  {
+    "case": "lidc_0030a",
+    "patient_id": "LIDC-IDRI-0030",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.986011151772797848993829243183",
+    "xml_file": "tcia-lidc-xml/185/125.xml",
+    "shape_zyx": [
+      119,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 49,
+    "vox_label1": 147,
+    "vox_label2": 2373,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0033a",
+    "patient_id": "LIDC-IDRI-0033",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.513023675145166449943177283490",
+    "xml_file": "tcia-lidc-xml/185/131.xml",
+    "shape_zyx": [
+      137,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 5,
+    "n_small_points": 8,
+    "vox_label1": 179,
+    "vox_label2": 3082,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0035a",
+    "patient_id": "LIDC-IDRI-0035",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.161002239822118346732951898613",
+    "xml_file": "tcia-lidc-xml/185/134.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.8203,
+      0.8203
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 2,
+    "n_small_points": 14,
+    "vox_label1": 83,
+    "vox_label2": 409,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0037a",
+    "patient_id": "LIDC-IDRI-0037",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.219909753224298157409438012179",
+    "xml_file": "tcia-lidc-xml/185/138.xml",
+    "shape_zyx": [
+      141,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.625,
+      0.625
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 1,
+    "vox_label1": 1601,
+    "vox_label2": 111,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0044a",
+    "patient_id": "LIDC-IDRI-0044",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.511347030803753100045216493273",
+    "xml_file": "tcia-lidc-xml/185/152.xml",
+    "shape_zyx": [
+      147,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 13,
+    "n_small_points": 4,
+    "vox_label1": 7901,
+    "vox_label2": 2204,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0059a",
+    "patient_id": "LIDC-IDRI-0059",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.128023902651233986592378348912",
+    "xml_file": "tcia-lidc-xml/185/190.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 8,
+    "vox_label1": 461,
+    "vox_label2": 413,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0060a",
+    "patient_id": "LIDC-IDRI-0060",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.463214953282361219537913355115",
+    "xml_file": "tcia-lidc-xml/185/191.xml",
+    "shape_zyx": [
+      115,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 13,
+    "n_small_points": 7,
+    "vox_label1": 3430,
+    "vox_label2": 3005,
+    "n_nodule_components": 5,
+    "issues": []
+  },
+  {
+    "case": "lidc_0064a",
+    "patient_id": "LIDC-IDRI-0064",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.487268565754493433372433148666",
+    "xml_file": "tcia-lidc-xml/185/199.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 8,
+    "n_small_points": 4,
+    "vox_label1": 9017,
+    "vox_label2": 101,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0070a",
+    "patient_id": "LIDC-IDRI-0070",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.178391668569567816549737454720",
+    "xml_file": "tcia-lidc-xml/185/210.xml",
+    "shape_zyx": [
+      133,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7422,
+      0.7422
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 14,
+    "vox_label1": 122,
+    "vox_label2": 328,
+    "n_nodule_components": 3,
+    "issues": []
+  },
+  {
+    "case": "lidc_0073a",
+    "patient_id": "LIDC-IDRI-0073",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.279300249795483097365868125932",
+    "xml_file": "tcia-lidc-xml/185/216.xml",
+    "shape_zyx": [
+      131,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 6,
+    "vox_label1": 1609,
+    "vox_label2": 3214,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0077a",
+    "patient_id": "LIDC-IDRI-0077",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.669435869708883155232318480131",
+    "xml_file": "tcia-lidc-xml/185/224.xml",
+    "shape_zyx": [
+      130,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.6641,
+      0.6641
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 5,
+    "n_small_points": 15,
+    "vox_label1": 4614,
+    "vox_label2": 1652,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0078a",
+    "patient_id": "LIDC-IDRI-0078",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.303494235102183795724852353824",
+    "xml_file": "tcia-lidc-xml/157/158.xml",
+    "shape_zyx": [
+      87,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.65,
+      0.65
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 13,
+    "n_small_points": 13,
+    "vox_label1": 7291,
+    "vox_label2": 957,
+    "n_nodule_components": 5,
+    "issues": []
+  },
+  {
+    "case": "lidc_0079a",
+    "patient_id": "LIDC-IDRI-0079",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.213233719488315954975724605159",
+    "xml_file": "tcia-lidc-xml/157/160.xml",
+    "shape_zyx": [
+      113,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.698,
+      0.698
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 4,
+    "vox_label1": 853,
+    "vox_label2": 200,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0082a",
+    "patient_id": "LIDC-IDRI-0082",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.652347820272212119124022644822",
+    "xml_file": "tcia-lidc-xml/185/233.xml",
+    "shape_zyx": [
+      242,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 3,
+    "n_small_points": 0,
+    "vox_label1": 4580,
+    "vox_label2": 0,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0084a",
+    "patient_id": "LIDC-IDRI-0084",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.288701997968615460794642979503",
+    "xml_file": "tcia-lidc-xml/185/236.xml",
+    "shape_zyx": [
+      166,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.0,
+      0.705,
+      0.705
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 13,
+    "n_small_points": 38,
+    "vox_label1": 405,
+    "vox_label2": 3756,
+    "n_nodule_components": 4,
+    "issues": []
+  },
+  {
+    "case": "lidc_0087a",
+    "patient_id": "LIDC-IDRI-0087",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.194632613233275988184244485809",
+    "xml_file": "tcia-lidc-xml/185/243.xml",
+    "shape_zyx": [
+      130,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 9,
+    "vox_label1": 3189,
+    "vox_label2": 722,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0092a",
+    "patient_id": "LIDC-IDRI-0092",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.286217539434358186648717203667",
+    "xml_file": "tcia-lidc-xml/185/252.xml",
+    "shape_zyx": [
+      241,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7734,
+      0.7734
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 13,
+    "n_small_points": 11,
+    "vox_label1": 757,
+    "vox_label2": 642,
+    "n_nodule_components": 4,
+    "issues": []
+  },
+  {
+    "case": "lidc_0093a",
+    "patient_id": "LIDC-IDRI-0093",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.227707494413800460340110762069",
+    "xml_file": "tcia-lidc-xml/185/253.xml",
+    "shape_zyx": [
+      125,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.6641,
+      0.6641
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 5,
+    "n_small_points": 10,
+    "vox_label1": 251,
+    "vox_label2": 953,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0095a",
+    "patient_id": "LIDC-IDRI-0095",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.137773550852881583165286615668",
+    "xml_file": "tcia-lidc-xml/185/257.xml",
+    "shape_zyx": [
+      343,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.0,
+      0.5996,
+      0.5996
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 9,
+    "n_small_points": 15,
+    "vox_label1": 10541,
+    "vox_label2": 2440,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0097a",
+    "patient_id": "LIDC-IDRI-0097",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.461155505515403114280165935891",
+    "xml_file": "tcia-lidc-xml/185/262.xml",
+    "shape_zyx": [
+      245,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.834,
+      0.834
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 3,
+    "n_small_points": 25,
+    "vox_label1": 314,
+    "vox_label2": 1524,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0106a",
+    "patient_id": "LIDC-IDRI-0106",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.712472578497712558367294720243",
+    "xml_file": "tcia-lidc-xml/185/278.xml",
+    "shape_zyx": [
+      158,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.0,
+      0.698,
+      0.698
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 10,
+    "n_small_points": 46,
+    "vox_label1": 290,
+    "vox_label2": 4110,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0108a",
+    "patient_id": "LIDC-IDRI-0108",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.251215764736737018371915284679",
+    "xml_file": "tcia-lidc-xml/185/282.xml",
+    "shape_zyx": [
+      143,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7031,
+      0.7031
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 6,
+    "n_small_points": 11,
+    "vox_label1": 1597,
+    "vox_label2": 480,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0109a",
+    "patient_id": "LIDC-IDRI-0109",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.276710697414087561012670296643",
+    "xml_file": "tcia-lidc-xml/185/285.xml",
+    "shape_zyx": [
+      223,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 2,
+    "vox_label1": 939,
+    "vox_label2": 145,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0117a",
+    "patient_id": "LIDC-IDRI-0117",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.295958572786158575287945391206",
+    "xml_file": "tcia-lidc-xml/185/298.xml",
+    "shape_zyx": [
+      122,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      3.0,
+      0.65,
+      0.65
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 0,
+    "vox_label1": 281,
+    "vox_label2": 165,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0119a",
+    "patient_id": "LIDC-IDRI-0119",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.185154482385982570363528682299",
+    "xml_file": "tcia-lidc-xml/186/000.xml",
+    "shape_zyx": [
+      345,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.0,
+      0.541,
+      0.541
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 8,
+    "n_small_points": 13,
+    "vox_label1": 2894,
+    "vox_label2": 1702,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0122a",
+    "patient_id": "LIDC-IDRI-0122",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.108197895896446896160048741492",
+    "xml_file": "tcia-lidc-xml/186/006.xml",
+    "shape_zyx": [
+      119,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7422,
+      0.7422
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 4,
+    "n_small_points": 0,
+    "vox_label1": 96,
+    "vox_label2": 0,
+    "n_nodule_components": 1,
+    "issues": []
+  },
+  {
+    "case": "lidc_0125a",
+    "patient_id": "LIDC-IDRI-0125",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.316393351033132458296975008261",
+    "xml_file": "tcia-lidc-xml/186/011.xml",
+    "shape_zyx": [
+      238,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      1.25,
+      0.8984,
+      0.8984
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 5,
+    "n_small_points": 21,
+    "vox_label1": 82,
+    "vox_label2": 1589,
+    "n_nodule_components": 2,
+    "issues": []
+  },
+  {
+    "case": "lidc_0126a",
+    "patient_id": "LIDC-IDRI-0126",
+    "series_instance_uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.454273545863197752384437758130",
+    "xml_file": "tcia-lidc-xml/186/012.xml",
+    "shape_zyx": [
+      137,
+      512,
+      512
+    ],
+    "spacing_zyx": [
+      2.5,
+      0.7812,
+      0.7812
+    ],
+    "in_plane_match": true,
+    "z_span": 0.0,
+    "num_readers": 4,
+    "n_contour_marks": 7,
+    "n_small_points": 4,
+    "vox_label1": 132,
+    "vox_label2": 112,
+    "n_nodule_components": 2,
+    "issues": []
+  }
+]

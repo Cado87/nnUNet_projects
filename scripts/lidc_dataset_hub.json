@@ -1,0 +1,22 @@
+{
+    "channel_names": {
+        "0": "CT"
+    },
+    "labels": {
+        "background": 0,
+        "nodule": 1,
+        "ignore": 2
+    },
+    "numTraining": 1010,
+    "file_ending": ".nii.gz",
+    "name": "Dataset237_LIDC",
+    "description": "Thoracic CT scans from the LIDC-IDRI collection (TCIA), one scan per patient (1010 cases), with lung nodule labels regenerated from the original reader annotations (TCIA LIDC-XML-only.zip): nodule = voxels inside the 'nodule >= 3 mm' outlines of at least 2 of the 4 readers, ignore = nodules outlined by only one reader and small (< 3 mm) nodules. This dataset supersedes Dataset022_LIDC, whose masks were made by an undocumented procedure. Images are referenced from Dataset022_LIDC via the dataset key; only the labels are stored here, except for LIDC-IDRI-0085 and 0672, whose images are truncated in Dataset022_LIDC and were converted from DICOM into imagesTr.",
+    "license": "CC-BY-3.0",
+    "reference": [
+        "https://www.cancerimagingarchive.net/collection/lidc-idri/"
+    ],
+    "citation": [
+        "Armato SG 3rd, McLennan G, Bidaut L, McNitt-Gray MF, Meyer CR, Reeves AP, et al. (2015). Data From LIDC-IDRI [Data set]. The Cancer Imaging Archive. https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX",
+        "Armato SG 3rd, McLennan G, Bidaut L, McNitt-Gray MF, Meyer CR, Reeves AP, et al. (2011). The Lung Image Database Consortium (LIDC) and Image Database Resource Initiative (IDRI): A Completed Reference Database of Lung Nodules on CT Scans. Medical Physics 38(2), 915-931. https://doi.org/10.1118/1.3528204"
+    ]
+}

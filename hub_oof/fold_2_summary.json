@@ -1,0 +1,3258 @@
+{
+    "foreground_mean": {
+        "Dice": 0.5964895915760338,
+        "FN": 366.11386138613864,
+        "FP": 258.44554455445547,
+        "IoU": 0.4942798518868653,
+        "TN": 66602285.07920792,
+        "TP": 964.440594059406,
+        "n_pred": 1222.8861386138615,
+        "n_ref": 1330.5544554455446
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.5964895915760338,
+            "FN": 366.11386138613864,
+            "FP": 258.44554455445547,
+            "IoU": 0.4942798518868653,
+            "TN": 66602285.07920792,
+            "TP": 964.440594059406,
+            "n_pred": 1222.8861386138615,
+            "n_ref": 1330.5544554455446
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8210329952197738,
+                    "FN": 685,
+                    "FP": 850,
+                    "IoU": 0.6964003164556962,
+                    "TN": 36695104,
+                    "TP": 3521,
+                    "n_pred": 4371,
+                    "n_ref": 4206
+                }
+            },
+            "prediction_file": "lidc_0003a.nii.gz",
+            "reference_file": "lidc_0003a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6903073286052009,
+                    "FN": 84,
+                    "FP": 47,
+                    "IoU": 0.5270758122743683,
+                    "TN": 72612797,
+                    "TP": 146,
+                    "n_pred": 193,
+                    "n_ref": 230
+                }
+            },
+            "prediction_file": "lidc_0010a.nii.gz",
+            "reference_file": "lidc_0010a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9452105851658591,
+                    "FN": 74,
+                    "FP": 73,
+                    "IoU": 0.896113074204947,
+                    "TN": 29882711,
+                    "TP": 1268,
+                    "n_pred": 1341,
+                    "n_ref": 1342
+                }
+            },
+            "prediction_file": "lidc_0014a.nii.gz",
+            "reference_file": "lidc_0014a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8116077260427358,
+                    "FN": 243,
+                    "FP": 1776,
+                    "IoU": 0.6829459798994975,
+                    "TN": 79947117,
+                    "TP": 4349,
+                    "n_pred": 6125,
+                    "n_ref": 4592
+                }
+            },
+            "prediction_file": "lidc_0019a.nii.gz",
+            "reference_file": "lidc_0019a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.672,
+                    "FN": 52,
+                    "FP": 30,
+                    "IoU": 0.5060240963855421,
+                    "TN": 58968822,
+                    "TP": 84,
+                    "n_pred": 114,
+                    "n_ref": 136
+                }
+            },
+            "prediction_file": "lidc_0020a.nii.gz",
+            "reference_file": "lidc_0020a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 69467193,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0025a.nii.gz",
+            "reference_file": "lidc_0025a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7936507936507936,
+                    "FN": 6,
+                    "FP": 7,
+                    "IoU": 0.6578947368421053,
+                    "TN": 67365826,
+                    "TP": 25,
+                    "n_pred": 32,
+                    "n_ref": 31
+                }
+            },
+            "prediction_file": "lidc_0026a.nii.gz",
+            "reference_file": "lidc_0026a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 144,
+                    "IoU": 0.0,
+                    "TN": 71549412,
+                    "TP": 0,
+                    "n_pred": 144,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0029a.nii.gz",
+            "reference_file": "lidc_0029a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9222123632061521,
+                    "FN": 126,
+                    "FP": 137,
+                    "IoU": 0.8556531284302964,
+                    "TN": 39056810,
+                    "TP": 1559,
+                    "n_pred": 1696,
+                    "n_ref": 1685
+                }
+            },
+            "prediction_file": "lidc_0041a.nii.gz",
+            "reference_file": "lidc_0041a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.46482928835870013,
+                    "FN": 658,
+                    "FP": 643,
+                    "IoU": 0.3027867095391211,
+                    "TN": 34856444,
+                    "TP": 565,
+                    "n_pred": 1208,
+                    "n_ref": 1223
+                }
+            },
+            "prediction_file": "lidc_0049a.nii.gz",
+            "reference_file": "lidc_0049a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9266653868304857,
+                    "FN": 508,
+                    "FP": 256,
+                    "IoU": 0.8633518154176355,
+                    "TN": 29092187,
+                    "TP": 4827,
+                    "n_pred": 5083,
+                    "n_ref": 5335
+                }
+            },
+            "prediction_file": "lidc_0053a.nii.gz",
+            "reference_file": "lidc_0053a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9039070749736009,
+                    "FN": 135,
+                    "FP": 47,
+                    "IoU": 0.8246628131021194,
+                    "TN": 63960984,
+                    "TP": 856,
+                    "n_pred": 903,
+                    "n_ref": 991
+                }
+            },
+            "prediction_file": "lidc_0067a.nii.gz",
+            "reference_file": "lidc_0067a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8644251626898047,
+                    "FN": 1625,
+                    "FP": 625,
+                    "IoU": 0.7612225405921681,
+                    "TN": 67359279,
+                    "TP": 7173,
+                    "n_pred": 7798,
+                    "n_ref": 8798
+                }
+            },
+            "prediction_file": "lidc_0075a.nii.gz",
+            "reference_file": "lidc_0075a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7878787878787878,
+                    "FN": 21,
+                    "FP": 0,
+                    "IoU": 0.65,
+                    "TN": 69991118,
+                    "TP": 39,
+                    "n_pred": 39,
+                    "n_ref": 60
+                }
+            },
+            "prediction_file": "lidc_0085a.nii.gz",
+            "reference_file": "lidc_0085a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.030303030303030304,
+                    "FN": 21,
+                    "FP": 4907,
+                    "IoU": 0.015384615384615385,
+                    "TN": 64481452,
+                    "TP": 77,
+                    "n_pred": 4984,
+                    "n_ref": 98
+                }
+            },
+            "prediction_file": "lidc_0086a.nii.gz",
+            "reference_file": "lidc_0086a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8695652173913043,
+                    "FN": 8,
+                    "FP": 13,
+                    "IoU": 0.7692307692307693,
+                    "TN": 34864733,
+                    "TP": 70,
+                    "n_pred": 83,
+                    "n_ref": 78
+                }
+            },
+            "prediction_file": "lidc_0090a.nii.gz",
+            "reference_file": "lidc_0090a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.901505310613586,
+                    "FN": 946,
+                    "FP": 343,
+                    "IoU": 0.8206733444629939,
+                    "TN": 100918252,
+                    "TP": 5899,
+                    "n_pred": 6242,
+                    "n_ref": 6845
+                }
+            },
+            "prediction_file": "lidc_0094a.nii.gz",
+            "reference_file": "lidc_0094a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.82421875,
+                    "FN": 7,
+                    "FP": 83,
+                    "IoU": 0.7009966777408638,
+                    "TN": 33291556,
+                    "TP": 211,
+                    "n_pred": 294,
+                    "n_ref": 218
+                }
+            },
+            "prediction_file": "lidc_0096a.nii.gz",
+            "reference_file": "lidc_0096a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8182616330114135,
+                    "FN": 6,
+                    "FP": 201,
+                    "IoU": 0.6924219910846954,
+                    "TN": 27262146,
+                    "TP": 466,
+                    "n_pred": 667,
+                    "n_ref": 472
+                }
+            },
+            "prediction_file": "lidc_0098a.nii.gz",
+            "reference_file": "lidc_0098a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.37150127226463103,
+                    "FN": 9,
+                    "FP": 238,
+                    "IoU": 0.228125,
+                    "TN": 29097068,
+                    "TP": 73,
+                    "n_pred": 311,
+                    "n_ref": 82
+                }
+            },
+            "prediction_file": "lidc_0103a.nii.gz",
+            "reference_file": "lidc_0103a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9145332808192201,
+                    "FN": 201,
+                    "FP": 16,
+                    "IoU": 0.8425253991291727,
+                    "TN": 27523352,
+                    "TP": 1161,
+                    "n_pred": 1177,
+                    "n_ref": 1362
+                }
+            },
+            "prediction_file": "lidc_0104a.nii.gz",
+            "reference_file": "lidc_0104a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8722885693395077,
+                    "FN": 737,
+                    "FP": 311,
+                    "IoU": 0.7735033499027447,
+                    "TN": 34856280,
+                    "TP": 3579,
+                    "n_pred": 3890,
+                    "n_ref": 4316
+                }
+            },
+            "prediction_file": "lidc_0111a.nii.gz",
+            "reference_file": "lidc_0111a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7531380753138075,
+                    "FN": 8,
+                    "FP": 51,
+                    "IoU": 0.6040268456375839,
+                    "TN": 38010598,
+                    "TP": 90,
+                    "n_pred": 141,
+                    "n_ref": 98
+                }
+            },
+            "prediction_file": "lidc_0113a.nii.gz",
+            "reference_file": "lidc_0113a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8590163934426229,
+                    "FN": 413,
+                    "FP": 60,
+                    "IoU": 0.7528735632183908,
+                    "TN": 72611138,
+                    "TP": 1441,
+                    "n_pred": 1501,
+                    "n_ref": 1854
+                }
+            },
+            "prediction_file": "lidc_0121a.nii.gz",
+            "reference_file": "lidc_0121a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 149,
+                    "IoU": 0.0,
+                    "TN": 71552150,
+                    "TP": 0,
+                    "n_pred": 149,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0138a.nii.gz",
+            "reference_file": "lidc_0138a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.825531914893617,
+                    "FN": 36,
+                    "FP": 46,
+                    "IoU": 0.7028985507246377,
+                    "TN": 37482344,
+                    "TP": 194,
+                    "n_pred": 240,
+                    "n_ref": 230
+                }
+            },
+            "prediction_file": "lidc_0149a.nii.gz",
+            "reference_file": "lidc_0149a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9448934606906686,
+                    "FN": 101,
+                    "FP": 124,
+                    "IoU": 0.8955431754874652,
+                    "TN": 36435654,
+                    "TP": 1929,
+                    "n_pred": 2053,
+                    "n_ref": 2030
+                }
+            },
+            "prediction_file": "lidc_0153a.nii.gz",
+            "reference_file": "lidc_0153a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 66,
+                    "FP": 51,
+                    "IoU": 0.0,
+                    "TN": 62389826,
+                    "TP": 0,
+                    "n_pred": 51,
+                    "n_ref": 66
+                }
+            },
+            "prediction_file": "lidc_0155a.nii.gz",
+            "reference_file": "lidc_0155a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.37829457364341085,
+                    "FN": 401,
+                    "FP": 0,
+                    "IoU": 0.2332695984703633,
+                    "TN": 65794879,
+                    "TP": 122,
+                    "n_pred": 122,
+                    "n_ref": 523
+                }
+            },
+            "prediction_file": "lidc_0158a.nii.gz",
+            "reference_file": "lidc_0158a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8104868913857678,
+                    "FN": 82,
+                    "FP": 171,
+                    "IoU": 0.681360201511335,
+                    "TN": 65791240,
+                    "TP": 541,
+                    "n_pred": 712,
+                    "n_ref": 623
+                }
+            },
+            "prediction_file": "lidc_0161a.nii.gz",
+            "reference_file": "lidc_0161a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8976404120970423,
+                    "FN": 344,
+                    "FP": 272,
+                    "IoU": 0.8142900211034066,
+                    "TN": 67628844,
+                    "TP": 2701,
+                    "n_pred": 2973,
+                    "n_ref": 3045
+                }
+            },
+            "prediction_file": "lidc_0164a.nii.gz",
+            "reference_file": "lidc_0164a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9018653690186537,
+                    "FN": 777,
+                    "FP": 796,
+                    "IoU": 0.8212703101920237,
+                    "TN": 53992863,
+                    "TP": 7228,
+                    "n_pred": 8024,
+                    "n_ref": 8005
+                }
+            },
+            "prediction_file": "lidc_0170a.nii.gz",
+            "reference_file": "lidc_0170a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8798737174427782,
+                    "FN": 589,
+                    "FP": 172,
+                    "IoU": 0.7855129650507328,
+                    "TN": 33288340,
+                    "TP": 2787,
+                    "n_pred": 2959,
+                    "n_ref": 3376
+                }
+            },
+            "prediction_file": "lidc_0172a.nii.gz",
+            "reference_file": "lidc_0172a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.4553846153846154,
+                    "FN": 20,
+                    "FP": 334,
+                    "IoU": 0.2948207171314741,
+                    "TN": 56097040,
+                    "TP": 148,
+                    "n_pred": 482,
+                    "n_ref": 168
+                }
+            },
+            "prediction_file": "lidc_0176a.nii.gz",
+            "reference_file": "lidc_0176a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7878787878787878,
+                    "FN": 6,
+                    "FP": 1,
+                    "IoU": 0.65,
+                    "TN": 32767877,
+                    "TP": 13,
+                    "n_pred": 14,
+                    "n_ref": 19
+                }
+            },
+            "prediction_file": "lidc_0178a.nii.gz",
+            "reference_file": "lidc_0178a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7134268537074149,
+                    "FN": 1087,
+                    "FP": 57,
+                    "IoU": 0.5545171339563862,
+                    "TN": 32235192,
+                    "TP": 1424,
+                    "n_pred": 1481,
+                    "n_ref": 2511
+                }
+            },
+            "prediction_file": "lidc_0179a.nii.gz",
+            "reference_file": "lidc_0179a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 1107,
+                    "IoU": 0.0,
+                    "TN": 62388160,
+                    "TP": 0,
+                    "n_pred": 1107,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0180a.nii.gz",
+            "reference_file": "lidc_0180a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8740963855421687,
+                    "FN": 536,
+                    "FP": 300,
+                    "IoU": 0.7763509898341359,
+                    "TN": 39315815,
+                    "TP": 2902,
+                    "n_pred": 3202,
+                    "n_ref": 3438
+                }
+            },
+            "prediction_file": "lidc_0181a.nii.gz",
+            "reference_file": "lidc_0181a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.47547169811320755,
+                    "FN": 359,
+                    "FP": 58,
+                    "IoU": 0.3118811881188119,
+                    "TN": 64485820,
+                    "TP": 189,
+                    "n_pred": 247,
+                    "n_ref": 548
+                }
+            },
+            "prediction_file": "lidc_0192a.nii.gz",
+            "reference_file": "lidc_0192a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5010679733634879,
+                    "FN": 3781,
+                    "FP": 190,
+                    "IoU": 0.3342833193629505,
+                    "TN": 39053168,
+                    "TP": 1994,
+                    "n_pred": 2184,
+                    "n_ref": 5775
+                }
+            },
+            "prediction_file": "lidc_0194a.nii.gz",
+            "reference_file": "lidc_0194a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8956951305575159,
+                    "FN": 463,
+                    "FP": 1015,
+                    "IoU": 0.8110940695296524,
+                    "TN": 34856961,
+                    "TP": 6346,
+                    "n_pred": 7361,
+                    "n_ref": 6809
+                }
+            },
+            "prediction_file": "lidc_0195a.nii.gz",
+            "reference_file": "lidc_0195a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8965183752417795,
+                    "FN": 135,
+                    "FP": 79,
+                    "IoU": 0.8124452234881683,
+                    "TN": 78903626,
+                    "TP": 927,
+                    "n_pred": 1006,
+                    "n_ref": 1062
+                }
+            },
+            "prediction_file": "lidc_0206a.nii.gz",
+            "reference_file": "lidc_0206a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 56885022,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0218a.nii.gz",
+            "reference_file": "lidc_0218a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9459459459459459,
+                    "FN": 7,
+                    "FP": 1,
+                    "IoU": 0.8974358974358975,
+                    "TN": 29620496,
+                    "TP": 70,
+                    "n_pred": 71,
+                    "n_ref": 77
+                }
+            },
+            "prediction_file": "lidc_0230a.nii.gz",
+            "reference_file": "lidc_0230a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8127208480565371,
+                    "FN": 53,
+                    "FP": 53,
+                    "IoU": 0.6845238095238095,
+                    "TN": 34864610,
+                    "TP": 230,
+                    "n_pred": 283,
+                    "n_ref": 283
+                }
+            },
+            "prediction_file": "lidc_0234a.nii.gz",
+            "reference_file": "lidc_0234a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.824634655532359,
+                    "FN": 46,
+                    "FP": 122,
+                    "IoU": 0.7015985790408525,
+                    "TN": 36435096,
+                    "TP": 395,
+                    "n_pred": 517,
+                    "n_ref": 441
+                }
+            },
+            "prediction_file": "lidc_0235a.nii.gz",
+            "reference_file": "lidc_0235a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8987012987012987,
+                    "FN": 30,
+                    "FP": 9,
+                    "IoU": 0.8160377358490566,
+                    "TN": 34864541,
+                    "TP": 173,
+                    "n_pred": 182,
+                    "n_ref": 203
+                }
+            },
+            "prediction_file": "lidc_0255a.nii.gz",
+            "reference_file": "lidc_0255a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8650793650793651,
+                    "FN": 117,
+                    "FP": 53,
+                    "IoU": 0.7622377622377622,
+                    "TN": 34864437,
+                    "TP": 545,
+                    "n_pred": 598,
+                    "n_ref": 662
+                }
+            },
+            "prediction_file": "lidc_0257a.nii.gz",
+            "reference_file": "lidc_0257a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9262820512820513,
+                    "FN": 83,
+                    "FP": 9,
+                    "IoU": 0.8626865671641791,
+                    "TN": 30670178,
+                    "TP": 578,
+                    "n_pred": 587,
+                    "n_ref": 661
+                }
+            },
+            "prediction_file": "lidc_0277a.nii.gz",
+            "reference_file": "lidc_0277a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8897196261682243,
+                    "FN": 43,
+                    "FP": 16,
+                    "IoU": 0.8013468013468014,
+                    "TN": 56097756,
+                    "TP": 238,
+                    "n_pred": 254,
+                    "n_ref": 281
+                }
+            },
+            "prediction_file": "lidc_0278a.nii.gz",
+            "reference_file": "lidc_0278a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5543205449982073,
+                    "FN": 1112,
+                    "FP": 131,
+                    "IoU": 0.3834325396825397,
+                    "TN": 39581343,
+                    "TP": 773,
+                    "n_pred": 904,
+                    "n_ref": 1885
+                }
+            },
+            "prediction_file": "lidc_0285a.nii.gz",
+            "reference_file": "lidc_0285a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 126876604,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0293a.nii.gz",
+            "reference_file": "lidc_0293a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.4572317262830482,
+                    "FN": 93,
+                    "FP": 256,
+                    "IoU": 0.2963709677419355,
+                    "TN": 141293299,
+                    "TP": 147,
+                    "n_pred": 403,
+                    "n_ref": 240
+                }
+            },
+            "prediction_file": "lidc_0297a.nii.gz",
+            "reference_file": "lidc_0297a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5303867403314917,
+                    "FN": 228,
+                    "FP": 367,
+                    "IoU": 0.3609022556390977,
+                    "TN": 134473372,
+                    "TP": 336,
+                    "n_pred": 703,
+                    "n_ref": 564
+                }
+            },
+            "prediction_file": "lidc_0301a.nii.gz",
+            "reference_file": "lidc_0301a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.32583913869537684,
+                    "FN": 4163,
+                    "FP": 95,
+                    "IoU": 0.19462833364857196,
+                    "TN": 66311009,
+                    "TP": 1029,
+                    "n_pred": 1124,
+                    "n_ref": 5192
+                }
+            },
+            "prediction_file": "lidc_0305a.nii.gz",
+            "reference_file": "lidc_0305a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5340453938584779,
+                    "FN": 112,
+                    "FP": 237,
+                    "IoU": 0.36429872495446264,
+                    "TN": 147836706,
+                    "TP": 200,
+                    "n_pred": 437,
+                    "n_ref": 312
+                }
+            },
+            "prediction_file": "lidc_0308a.nii.gz",
+            "reference_file": "lidc_0308a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6331538001196888,
+                    "FN": 602,
+                    "FP": 11,
+                    "IoU": 0.46322241681260945,
+                    "TN": 65534542,
+                    "TP": 529,
+                    "n_pred": 540,
+                    "n_ref": 1131
+                }
+            },
+            "prediction_file": "lidc_0312a.nii.gz",
+            "reference_file": "lidc_0312a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7361111111111112,
+                    "FN": 52,
+                    "FP": 24,
+                    "IoU": 0.5824175824175825,
+                    "TN": 51117898,
+                    "TP": 106,
+                    "n_pred": 130,
+                    "n_ref": 158
+                }
+            },
+            "prediction_file": "lidc_0319a.nii.gz",
+            "reference_file": "lidc_0319a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.3505572441742654,
+                    "FN": 88,
+                    "FP": 553,
+                    "IoU": 0.21253071253071254,
+                    "TN": 68417944,
+                    "TP": 173,
+                    "n_pred": 726,
+                    "n_ref": 261
+                }
+            },
+            "prediction_file": "lidc_0326a.nii.gz",
+            "reference_file": "lidc_0326a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 63176075,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0331a.nii.gz",
+            "reference_file": "lidc_0331a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8708245243128964,
+                    "FN": 1905,
+                    "FP": 539,
+                    "IoU": 0.7712038944017974,
+                    "TN": 47436928,
+                    "TP": 8238,
+                    "n_pred": 8777,
+                    "n_ref": 10143
+                }
+            },
+            "prediction_file": "lidc_0332a.nii.gz",
+            "reference_file": "lidc_0332a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 62,
+                    "IoU": 0.0,
+                    "TN": 68941871,
+                    "TP": 0,
+                    "n_pred": 62,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0333a.nii.gz",
+            "reference_file": "lidc_0333a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8097267117249486,
+                    "FN": 1931,
+                    "FP": 659,
+                    "IoU": 0.6802863843969881,
+                    "TN": 30661964,
+                    "TP": 5511,
+                    "n_pred": 6170,
+                    "n_ref": 7442
+                }
+            },
+            "prediction_file": "lidc_0337a.nii.gz",
+            "reference_file": "lidc_0337a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.825,
+                    "FN": 58,
+                    "FP": 40,
+                    "IoU": 0.7021276595744681,
+                    "TN": 34077878,
+                    "TP": 231,
+                    "n_pred": 271,
+                    "n_ref": 289
+                }
+            },
+            "prediction_file": "lidc_0343a.nii.gz",
+            "reference_file": "lidc_0343a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5718032786885245,
+                    "FN": 1007,
+                    "FP": 299,
+                    "IoU": 0.4003673094582185,
+                    "TN": 131852779,
+                    "TP": 872,
+                    "n_pred": 1171,
+                    "n_ref": 1879
+                }
+            },
+            "prediction_file": "lidc_0344a.nii.gz",
+            "reference_file": "lidc_0344a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7729083665338645,
+                    "FN": 54,
+                    "FP": 3,
+                    "IoU": 0.6298701298701299,
+                    "TN": 70777069,
+                    "TP": 97,
+                    "n_pred": 100,
+                    "n_ref": 151
+                }
+            },
+            "prediction_file": "lidc_0350a.nii.gz",
+            "reference_file": "lidc_0350a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7380952380952381,
+                    "FN": 65,
+                    "FP": 1,
+                    "IoU": 0.5849056603773585,
+                    "TN": 26999347,
+                    "TP": 93,
+                    "n_pred": 94,
+                    "n_ref": 158
+                }
+            },
+            "prediction_file": "lidc_0351a.nii.gz",
+            "reference_file": "lidc_0351a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7147147147147147,
+                    "FN": 29,
+                    "FP": 66,
+                    "IoU": 0.5560747663551402,
+                    "TN": 73398488,
+                    "TP": 119,
+                    "n_pred": 185,
+                    "n_ref": 148
+                }
+            },
+            "prediction_file": "lidc_0352a.nii.gz",
+            "reference_file": "lidc_0352a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 34077634,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0357a.nii.gz",
+            "reference_file": "lidc_0357a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6995581737849779,
+                    "FN": 400,
+                    "FP": 8,
+                    "IoU": 0.5379388448471121,
+                    "TN": 92005357,
+                    "TP": 475,
+                    "n_pred": 483,
+                    "n_ref": 875
+                }
+            },
+            "prediction_file": "lidc_0358a.nii.gz",
+            "reference_file": "lidc_0358a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7884465261514442,
+                    "FN": 40,
+                    "FP": 502,
+                    "IoU": 0.6507731958762887,
+                    "TN": 26474426,
+                    "TP": 1010,
+                    "n_pred": 1512,
+                    "n_ref": 1050
+                }
+            },
+            "prediction_file": "lidc_0365a.nii.gz",
+            "reference_file": "lidc_0365a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7575512841221127,
+                    "FN": 46,
+                    "FP": 1455,
+                    "IoU": 0.609724388975559,
+                    "TN": 32763171,
+                    "TP": 2345,
+                    "n_pred": 3800,
+                    "n_ref": 2391
+                }
+            },
+            "prediction_file": "lidc_0366a.nii.gz",
+            "reference_file": "lidc_0366a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6075949367088608,
+                    "FN": 29,
+                    "FP": 2,
+                    "IoU": 0.43636363636363634,
+                    "TN": 66842774,
+                    "TP": 24,
+                    "n_pred": 26,
+                    "n_ref": 53
+                }
+            },
+            "prediction_file": "lidc_0374a.nii.gz",
+            "reference_file": "lidc_0374a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.45482866043613707,
+                    "FN": 874,
+                    "FP": 1,
+                    "IoU": 0.29435483870967744,
+                    "TN": 105903970,
+                    "TP": 365,
+                    "n_pred": 366,
+                    "n_ref": 1239
+                }
+            },
+            "prediction_file": "lidc_0375a.nii.gz",
+            "reference_file": "lidc_0375a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.40238704177323104,
+                    "FN": 7,
+                    "FP": 694,
+                    "IoU": 0.2518676627534685,
+                    "TN": 28300349,
+                    "TP": 236,
+                    "n_pred": 930,
+                    "n_ref": 243
+                }
+            },
+            "prediction_file": "lidc_0378a.nii.gz",
+            "reference_file": "lidc_0378a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7619047619047619,
+                    "FN": 12,
+                    "FP": 3,
+                    "IoU": 0.6153846153846154,
+                    "TN": 26476152,
+                    "TP": 24,
+                    "n_pred": 27,
+                    "n_ref": 36
+                }
+            },
+            "prediction_file": "lidc_0381a.nii.gz",
+            "reference_file": "lidc_0381a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7136086662153013,
+                    "FN": 358,
+                    "FP": 65,
+                    "IoU": 0.5547368421052632,
+                    "TN": 131855034,
+                    "TP": 527,
+                    "n_pred": 592,
+                    "n_ref": 885
+                }
+            },
+            "prediction_file": "lidc_0386a.nii.gz",
+            "reference_file": "lidc_0386a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 840,
+                    "FP": 34,
+                    "IoU": 0.0,
+                    "TN": 30145686,
+                    "TP": 0,
+                    "n_pred": 34,
+                    "n_ref": 840
+                }
+            },
+            "prediction_file": "lidc_0387a.nii.gz",
+            "reference_file": "lidc_0387a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.1967380224260958,
+                    "FN": 1412,
+                    "FP": 164,
+                    "IoU": 0.10910118711136235,
+                    "TN": 94102788,
+                    "TP": 193,
+                    "n_pred": 357,
+                    "n_ref": 1605
+                }
+            },
+            "prediction_file": "lidc_0388a.nii.gz",
+            "reference_file": "lidc_0388a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 68,
+                    "FP": 344,
+                    "IoU": 0.0,
+                    "TN": 121894305,
+                    "TP": 0,
+                    "n_pred": 344,
+                    "n_ref": 68
+                }
+            },
+            "prediction_file": "lidc_0397a.nii.gz",
+            "reference_file": "lidc_0397a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 30,
+                    "IoU": 0.0,
+                    "TN": 34864959,
+                    "TP": 0,
+                    "n_pred": 30,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0401a.nii.gz",
+            "reference_file": "lidc_0401a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7293625914315569,
+                    "FN": 176,
+                    "FP": 83,
+                    "IoU": 0.5740131578947368,
+                    "TN": 68155409,
+                    "TP": 349,
+                    "n_pred": 432,
+                    "n_ref": 525
+                }
+            },
+            "prediction_file": "lidc_0405a.nii.gz",
+            "reference_file": "lidc_0405a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 33029768,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0410a.nii.gz",
+            "reference_file": "lidc_0410a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 13,
+                    "IoU": 0.0,
+                    "TN": 59243119,
+                    "TP": 0,
+                    "n_pred": 13,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0418a.nii.gz",
+            "reference_file": "lidc_0418a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9488624504278856,
+                    "FN": 379,
+                    "FP": 111,
+                    "IoU": 0.9027005559968229,
+                    "TN": 74181716,
+                    "TP": 4546,
+                    "n_pred": 4657,
+                    "n_ref": 4925
+                }
+            },
+            "prediction_file": "lidc_0423a.nii.gz",
+            "reference_file": "lidc_0423a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 49804289,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0425a.nii.gz",
+            "reference_file": "lidc_0425a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9593023255813954,
+                    "FN": 16,
+                    "FP": 12,
+                    "IoU": 0.9217877094972067,
+                    "TN": 30408072,
+                    "TP": 330,
+                    "n_pred": 342,
+                    "n_ref": 346
+                }
+            },
+            "prediction_file": "lidc_0426a.nii.gz",
+            "reference_file": "lidc_0426a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 85457215,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0428a.nii.gz",
+            "reference_file": "lidc_0428a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 580,
+                    "FP": 191,
+                    "IoU": 0.0,
+                    "TN": 114291517,
+                    "TP": 0,
+                    "n_pred": 191,
+                    "n_ref": 580
+                }
+            },
+            "prediction_file": "lidc_0429a.nii.gz",
+            "reference_file": "lidc_0429a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 39843646,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0431a.nii.gz",
+            "reference_file": "lidc_0431a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5471014492753623,
+                    "FN": 240,
+                    "FP": 10,
+                    "IoU": 0.3765586034912718,
+                    "TN": 79951909,
+                    "TP": 151,
+                    "n_pred": 161,
+                    "n_ref": 391
+                }
+            },
+            "prediction_file": "lidc_0433a.nii.gz",
+            "reference_file": "lidc_0433a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6792452830188679,
+                    "FN": 510,
+                    "FP": 0,
+                    "IoU": 0.5142857142857142,
+                    "TN": 132643344,
+                    "TP": 540,
+                    "n_pred": 540,
+                    "n_ref": 1050
+                }
+            },
+            "prediction_file": "lidc_0434a.nii.gz",
+            "reference_file": "lidc_0434a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7377777777777778,
+                    "FN": 57,
+                    "FP": 2,
+                    "IoU": 0.5845070422535211,
+                    "TN": 68154738,
+                    "TP": 83,
+                    "n_pred": 85,
+                    "n_ref": 140
+                }
+            },
+            "prediction_file": "lidc_0444a.nii.gz",
+            "reference_file": "lidc_0444a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8435374149659864,
+                    "FN": 68,
+                    "FP": 1,
+                    "IoU": 0.7294117647058823,
+                    "TN": 85717004,
+                    "TP": 186,
+                    "n_pred": 187,
+                    "n_ref": 254
+                }
+            },
+            "prediction_file": "lidc_0445a.nii.gz",
+            "reference_file": "lidc_0445a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 17,
+                    "IoU": 0.0,
+                    "TN": 58715585,
+                    "TP": 0,
+                    "n_pred": 17,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0455a.nii.gz",
+            "reference_file": "lidc_0455a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8823068211516683,
+                    "FN": 1097,
+                    "FP": 254,
+                    "IoU": 0.7893998441153547,
+                    "TN": 63167331,
+                    "TP": 5064,
+                    "n_pred": 5318,
+                    "n_ref": 6161
+                }
+            },
+            "prediction_file": "lidc_0464a.nii.gz",
+            "reference_file": "lidc_0464a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 36700061,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0465a.nii.gz",
+            "reference_file": "lidc_0465a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 34599133,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0471a.nii.gz",
+            "reference_file": "lidc_0471a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 7,
+                    "IoU": 0.0,
+                    "TN": 30408586,
+                    "TP": 0,
+                    "n_pred": 7,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0472a.nii.gz",
+            "reference_file": "lidc_0472a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7208121827411168,
+                    "FN": 9,
+                    "FP": 46,
+                    "IoU": 0.5634920634920635,
+                    "TN": 146536543,
+                    "TP": 71,
+                    "n_pred": 117,
+                    "n_ref": 80
+                }
+            },
+            "prediction_file": "lidc_0478a.nii.gz",
+            "reference_file": "lidc_0478a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8024948024948025,
+                    "FN": 40,
+                    "FP": 55,
+                    "IoU": 0.6701388888888888,
+                    "TN": 36697878,
+                    "TP": 193,
+                    "n_pred": 248,
+                    "n_ref": 233
+                }
+            },
+            "prediction_file": "lidc_0480a.nii.gz",
+            "reference_file": "lidc_0480a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7913669064748201,
+                    "FN": 22,
+                    "FP": 7,
+                    "IoU": 0.6547619047619048,
+                    "TN": 72875529,
+                    "TP": 55,
+                    "n_pred": 62,
+                    "n_ref": 77
+                }
+            },
+            "prediction_file": "lidc_0483a.nii.gz",
+            "reference_file": "lidc_0483a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 174,
+                    "FP": 743,
+                    "IoU": 0.0,
+                    "TN": 120842251,
+                    "TP": 0,
+                    "n_pred": 743,
+                    "n_ref": 174
+                }
+            },
+            "prediction_file": "lidc_0488a.nii.gz",
+            "reference_file": "lidc_0488a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8788813886210222,
+                    "FN": 965,
+                    "FP": 291,
+                    "IoU": 0.7839325649406502,
+                    "TN": 36954902,
+                    "TP": 4557,
+                    "n_pred": 4848,
+                    "n_ref": 5522
+                }
+            },
+            "prediction_file": "lidc_0489a.nii.gz",
+            "reference_file": "lidc_0489a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6018348623853211,
+                    "FN": 207,
+                    "FP": 10,
+                    "IoU": 0.4304461942257218,
+                    "TN": 81263575,
+                    "TP": 164,
+                    "n_pred": 174,
+                    "n_ref": 371
+                }
+            },
+            "prediction_file": "lidc_0492a.nii.gz",
+            "reference_file": "lidc_0492a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8894914399218085,
+                    "FN": 3027,
+                    "FP": 478,
+                    "IoU": 0.8009766623133269,
+                    "TN": 74693429,
+                    "TP": 14106,
+                    "n_pred": 14584,
+                    "n_ref": 17133
+                }
+            },
+            "prediction_file": "lidc_0493a.nii.gz",
+            "reference_file": "lidc_0493a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 91224734,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0495a.nii.gz",
+            "reference_file": "lidc_0495a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7545219638242894,
+                    "FN": 94,
+                    "FP": 1,
+                    "IoU": 0.6058091286307054,
+                    "TN": 42204201,
+                    "TP": 146,
+                    "n_pred": 147,
+                    "n_ref": 240
+                }
+            },
+            "prediction_file": "lidc_0500a.nii.gz",
+            "reference_file": "lidc_0500a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 31456639,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0511a.nii.gz",
+            "reference_file": "lidc_0511a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 32243581,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0531a.nii.gz",
+            "reference_file": "lidc_0531a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9172482552342971,
+                    "FN": 41,
+                    "FP": 42,
+                    "IoU": 0.8471454880294659,
+                    "TN": 30932208,
+                    "TP": 460,
+                    "n_pred": 502,
+                    "n_ref": 501
+                }
+            },
+            "prediction_file": "lidc_0533a.nii.gz",
+            "reference_file": "lidc_0533a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 120846421,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0545a.nii.gz",
+            "reference_file": "lidc_0545a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9228130360205832,
+                    "FN": 27,
+                    "FP": 18,
+                    "IoU": 0.856687898089172,
+                    "TN": 35388979,
+                    "TP": 269,
+                    "n_pred": 287,
+                    "n_ref": 296
+                }
+            },
+            "prediction_file": "lidc_0552a.nii.gz",
+            "reference_file": "lidc_0552a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6818181818181818,
+                    "FN": 47,
+                    "FP": 9,
+                    "IoU": 0.5172413793103449,
+                    "TN": 78643084,
+                    "TP": 60,
+                    "n_pred": 69,
+                    "n_ref": 107
+                }
+            },
+            "prediction_file": "lidc_0554a.nii.gz",
+            "reference_file": "lidc_0554a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8492063492063492,
+                    "FN": 31,
+                    "FP": 7,
+                    "IoU": 0.7379310344827587,
+                    "TN": 68156424,
+                    "TP": 107,
+                    "n_pred": 114,
+                    "n_ref": 138
+                }
+            },
+            "prediction_file": "lidc_0555a.nii.gz",
+            "reference_file": "lidc_0555a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7983172482058897,
+                    "FN": 623,
+                    "FP": 192,
+                    "IoU": 0.664332784184514,
+                    "TN": 73397294,
+                    "TP": 1613,
+                    "n_pred": 1805,
+                    "n_ref": 2236
+                }
+            },
+            "prediction_file": "lidc_0562a.nii.gz",
+            "reference_file": "lidc_0562a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 4,
+                    "IoU": 0.0,
+                    "TN": 125042684,
+                    "TP": 0,
+                    "n_pred": 4,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0564a.nii.gz",
+            "reference_file": "lidc_0564a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7027027027027027,
+                    "FN": 56,
+                    "FP": 21,
+                    "IoU": 0.5416666666666666,
+                    "TN": 47447373,
+                    "TP": 91,
+                    "n_pred": 112,
+                    "n_ref": 147
+                }
+            },
+            "prediction_file": "lidc_0566a.nii.gz",
+            "reference_file": "lidc_0566a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7117117117117117,
+                    "FN": 1,
+                    "FP": 63,
+                    "IoU": 0.5524475524475524,
+                    "TN": 31716003,
+                    "TP": 79,
+                    "n_pred": 142,
+                    "n_ref": 80
+                }
+            },
+            "prediction_file": "lidc_0571a.nii.gz",
+            "reference_file": "lidc_0571a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8178294573643411,
+                    "FN": 74,
+                    "FP": 20,
+                    "IoU": 0.6918032786885245,
+                    "TN": 117177019,
+                    "TP": 211,
+                    "n_pred": 231,
+                    "n_ref": 285
+                }
+            },
+            "prediction_file": "lidc_0572a.nii.gz",
+            "reference_file": "lidc_0572a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 11,
+                    "IoU": 0.0,
+                    "TN": 43513442,
+                    "TP": 0,
+                    "n_pred": 11,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0584a.nii.gz",
+            "reference_file": "lidc_0584a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7950310559006211,
+                    "FN": 14,
+                    "FP": 19,
+                    "IoU": 0.6597938144329897,
+                    "TN": 67631057,
+                    "TP": 64,
+                    "n_pred": 83,
+                    "n_ref": 78
+                }
+            },
+            "prediction_file": "lidc_0592a.nii.gz",
+            "reference_file": "lidc_0592a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8530020703933747,
+                    "FN": 111,
+                    "FP": 31,
+                    "IoU": 0.7436823104693141,
+                    "TN": 69991056,
+                    "TP": 412,
+                    "n_pred": 443,
+                    "n_ref": 523
+                }
+            },
+            "prediction_file": "lidc_0596a.nii.gz",
+            "reference_file": "lidc_0596a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8923722149410223,
+                    "FN": 813,
+                    "FP": 1240,
+                    "IoU": 0.8056607345702386,
+                    "TN": 165912042,
+                    "TP": 8511,
+                    "n_pred": 9751,
+                    "n_ref": 9324
+                }
+            },
+            "prediction_file": "lidc_0606a.nii.gz",
+            "reference_file": "lidc_0606a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 33554252,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0616a.nii.gz",
+            "reference_file": "lidc_0616a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6413043478260869,
+                    "FN": 25,
+                    "FP": 41,
+                    "IoU": 0.472,
+                    "TN": 136048708,
+                    "TP": 59,
+                    "n_pred": 100,
+                    "n_ref": 84
+                }
+            },
+            "prediction_file": "lidc_0647a.nii.gz",
+            "reference_file": "lidc_0647a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8908610049955922,
+                    "FN": 1117,
+                    "FP": 740,
+                    "IoU": 0.8032005086901229,
+                    "TN": 152034084,
+                    "TP": 7579,
+                    "n_pred": 8319,
+                    "n_ref": 8696
+                }
+            },
+            "prediction_file": "lidc_0651a.nii.gz",
+            "reference_file": "lidc_0651a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 50,
+                    "IoU": 0.0,
+                    "TN": 157808369,
+                    "TP": 0,
+                    "n_pred": 50,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0665a.nii.gz",
+            "reference_file": "lidc_0665a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 6,
+                    "IoU": 0.0,
+                    "TN": 123731581,
+                    "TP": 0,
+                    "n_pred": 6,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0667a.nii.gz",
+            "reference_file": "lidc_0667a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 30408491,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0685a.nii.gz",
+            "reference_file": "lidc_0685a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9027777777777778,
+                    "FN": 13,
+                    "FP": 1,
+                    "IoU": 0.8227848101265823,
+                    "TN": 46136273,
+                    "TP": 65,
+                    "n_pred": 66,
+                    "n_ref": 78
+                }
+            },
+            "prediction_file": "lidc_0692a.nii.gz",
+            "reference_file": "lidc_0692a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 296,
+                    "FP": 1,
+                    "IoU": 0.0,
+                    "TN": 37747296,
+                    "TP": 0,
+                    "n_pred": 1,
+                    "n_ref": 296
+                }
+            },
+            "prediction_file": "lidc_0695a.nii.gz",
+            "reference_file": "lidc_0695a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.4918511311116517,
+                    "FN": 6053,
+                    "FP": 214,
+                    "IoU": 0.3261290322580645,
+                    "TN": 126079417,
+                    "TP": 3033,
+                    "n_pred": 3247,
+                    "n_ref": 9086
+                }
+            },
+            "prediction_file": "lidc_0698a.nii.gz",
+            "reference_file": "lidc_0698a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7871485943775101,
+                    "FN": 94,
+                    "FP": 65,
+                    "IoU": 0.6490066225165563,
+                    "TN": 51903145,
+                    "TP": 294,
+                    "n_pred": 359,
+                    "n_ref": 388
+                }
+            },
+            "prediction_file": "lidc_0712a.nii.gz",
+            "reference_file": "lidc_0712a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8577586206896551,
+                    "FN": 32,
+                    "FP": 34,
+                    "IoU": 0.7509433962264151,
+                    "TN": 31978026,
+                    "TP": 199,
+                    "n_pred": 233,
+                    "n_ref": 231
+                }
+            },
+            "prediction_file": "lidc_0724a.nii.gz",
+            "reference_file": "lidc_0724a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6394557823129252,
+                    "FN": 106,
+                    "FP": 0,
+                    "IoU": 0.47,
+                    "TN": 128447550,
+                    "TP": 94,
+                    "n_pred": 94,
+                    "n_ref": 200
+                }
+            },
+            "prediction_file": "lidc_0728a.nii.gz",
+            "reference_file": "lidc_0728a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 714,
+                    "IoU": 0.0,
+                    "TN": 110099766,
+                    "TP": 0,
+                    "n_pred": 714,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0731a.nii.gz",
+            "reference_file": "lidc_0731a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5866666666666667,
+                    "FN": 60,
+                    "FP": 2,
+                    "IoU": 0.41509433962264153,
+                    "TN": 65535101,
+                    "TP": 44,
+                    "n_pred": 46,
+                    "n_ref": 104
+                }
+            },
+            "prediction_file": "lidc_0736a.nii.gz",
+            "reference_file": "lidc_0736a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 29884342,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0737a.nii.gz",
+            "reference_file": "lidc_0737a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5925925925925926,
+                    "FN": 54,
+                    "FP": 1,
+                    "IoU": 0.42105263157894735,
+                    "TN": 143654817,
+                    "TP": 40,
+                    "n_pred": 41,
+                    "n_ref": 94
+                }
+            },
+            "prediction_file": "lidc_0739a.nii.gz",
+            "reference_file": "lidc_0739a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8173913043478261,
+                    "FN": 69,
+                    "FP": 99,
+                    "IoU": 0.6911764705882353,
+                    "TN": 52158805,
+                    "TP": 376,
+                    "n_pred": 475,
+                    "n_ref": 445
+                }
+            },
+            "prediction_file": "lidc_0740a.nii.gz",
+            "reference_file": "lidc_0740a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.3607937462417318,
+                    "FN": 1043,
+                    "FP": 20,
+                    "IoU": 0.22010271460014674,
+                    "TN": 78636694,
+                    "TP": 300,
+                    "n_pred": 320,
+                    "n_ref": 1343
+                }
+            },
+            "prediction_file": "lidc_0742a.nii.gz",
+            "reference_file": "lidc_0742a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 126090689,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0758a.nii.gz",
+            "reference_file": "lidc_0758a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 38272817,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0764a.nii.gz",
+            "reference_file": "lidc_0764a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6213953488372093,
+                    "FN": 247,
+                    "FP": 160,
+                    "IoU": 0.4507422402159244,
+                    "TN": 49018095,
+                    "TP": 334,
+                    "n_pred": 494,
+                    "n_ref": 581
+                }
+            },
+            "prediction_file": "lidc_0777a.nii.gz",
+            "reference_file": "lidc_0777a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 96707871,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0780a.nii.gz",
+            "reference_file": "lidc_0780a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.625,
+                    "FN": 29,
+                    "FP": 49,
+                    "IoU": 0.45454545454545453,
+                    "TN": 58978795,
+                    "TP": 65,
+                    "n_pred": 114,
+                    "n_ref": 94
+                }
+            },
+            "prediction_file": "lidc_0782a.nii.gz",
+            "reference_file": "lidc_0782a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.831764705882353,
+                    "FN": 168,
+                    "FP": 118,
+                    "IoU": 0.7119838872104733,
+                    "TN": 102758190,
+                    "TP": 707,
+                    "n_pred": 825,
+                    "n_ref": 875
+                }
+            },
+            "prediction_file": "lidc_0794a.nii.gz",
+            "reference_file": "lidc_0794a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.855184611983197,
+                    "FN": 473,
+                    "FP": 182,
+                    "IoU": 0.7470065662417922,
+                    "TN": 140232913,
+                    "TP": 1934,
+                    "n_pred": 2116,
+                    "n_ref": 2407
+                }
+            },
+            "prediction_file": "lidc_0807a.nii.gz",
+            "reference_file": "lidc_0807a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7843653930610452,
+                    "FN": 447,
+                    "FP": 44,
+                    "IoU": 0.6452312138728323,
+                    "TN": 120059729,
+                    "TP": 893,
+                    "n_pred": 937,
+                    "n_ref": 1340
+                }
+            },
+            "prediction_file": "lidc_0810a.nii.gz",
+            "reference_file": "lidc_0810a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9767441860465116,
+                    "FN": 0,
+                    "FP": 2,
+                    "IoU": 0.9545454545454546,
+                    "TN": 37486395,
+                    "TP": 42,
+                    "n_pred": 44,
+                    "n_ref": 42
+                }
+            },
+            "prediction_file": "lidc_0812a.nii.gz",
+            "reference_file": "lidc_0812a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 21,
+                    "IoU": 0.0,
+                    "TN": 34601256,
+                    "TP": 0,
+                    "n_pred": 21,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0824a.nii.gz",
+            "reference_file": "lidc_0824a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6098265895953757,
+                    "FN": 17,
+                    "FP": 523,
+                    "IoU": 0.4386694386694387,
+                    "TN": 78902775,
+                    "TP": 422,
+                    "n_pred": 945,
+                    "n_ref": 439
+                }
+            },
+            "prediction_file": "lidc_0825a.nii.gz",
+            "reference_file": "lidc_0825a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 532,
+                    "FP": 49,
+                    "IoU": 0.0,
+                    "TN": 129235472,
+                    "TP": 0,
+                    "n_pred": 49,
+                    "n_ref": 532
+                }
+            },
+            "prediction_file": "lidc_0826a.nii.gz",
+            "reference_file": "lidc_0826a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.844106463878327,
+                    "FN": 35,
+                    "FP": 6,
+                    "IoU": 0.7302631578947368,
+                    "TN": 66846568,
+                    "TP": 111,
+                    "n_pred": 117,
+                    "n_ref": 146
+                }
+            },
+            "prediction_file": "lidc_0828a.nii.gz",
+            "reference_file": "lidc_0828a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.09566787003610108,
+                    "FN": 10,
+                    "FP": 992,
+                    "IoU": 0.05023696682464455,
+                    "TN": 73316461,
+                    "TP": 53,
+                    "n_pred": 1045,
+                    "n_ref": 63
+                }
+            },
+            "prediction_file": "lidc_0834a.nii.gz",
+            "reference_file": "lidc_0834a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8343782654127482,
+                    "FN": 480,
+                    "FP": 154,
+                    "IoU": 0.7158225011205738,
+                    "TN": 126087598,
+                    "TP": 1597,
+                    "n_pred": 1751,
+                    "n_ref": 2077
+                }
+            },
+            "prediction_file": "lidc_0844a.nii.gz",
+            "reference_file": "lidc_0844a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8372093023255814,
+                    "FN": 40,
+                    "FP": 2,
+                    "IoU": 0.72,
+                    "TN": 55835986,
+                    "TP": 108,
+                    "n_pred": 110,
+                    "n_ref": 148
+                }
+            },
+            "prediction_file": "lidc_0848a.nii.gz",
+            "reference_file": "lidc_0848a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8188638799571275,
+                    "FN": 1391,
+                    "FP": 130,
+                    "IoU": 0.6932849364791288,
+                    "TN": 62906205,
+                    "TP": 3438,
+                    "n_pred": 3568,
+                    "n_ref": 4829
+                }
+            },
+            "prediction_file": "lidc_0850a.nii.gz",
+            "reference_file": "lidc_0850a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 33292149,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0853a.nii.gz",
+            "reference_file": "lidc_0853a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 11,
+                    "IoU": 0.0,
+                    "TN": 126875584,
+                    "TP": 0,
+                    "n_pred": 11,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0856a.nii.gz",
+            "reference_file": "lidc_0856a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6842105263157895,
+                    "FN": 143,
+                    "FP": 1,
+                    "IoU": 0.52,
+                    "TN": 99873460,
+                    "TP": 156,
+                    "n_pred": 157,
+                    "n_ref": 299
+                }
+            },
+            "prediction_file": "lidc_0857a.nii.gz",
+            "reference_file": "lidc_0857a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8026315789473685,
+                    "FN": 4,
+                    "FP": 26,
+                    "IoU": 0.6703296703296703,
+                    "TN": 57407546,
+                    "TP": 61,
+                    "n_pred": 87,
+                    "n_ref": 65
+                }
+            },
+            "prediction_file": "lidc_0864a.nii.gz",
+            "reference_file": "lidc_0864a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7989923375669151,
+                    "FN": 1794,
+                    "FP": 121,
+                    "IoU": 0.6652683097360601,
+                    "TN": 36956171,
+                    "TP": 3806,
+                    "n_pred": 3927,
+                    "n_ref": 5600
+                }
+            },
+            "prediction_file": "lidc_0865a.nii.gz",
+            "reference_file": "lidc_0865a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7310344827586207,
+                    "FN": 39,
+                    "FP": 0,
+                    "IoU": 0.5760869565217391,
+                    "TN": 32243517,
+                    "TP": 53,
+                    "n_pred": 53,
+                    "n_ref": 92
+                }
+            },
+            "prediction_file": "lidc_0868a.nii.gz",
+            "reference_file": "lidc_0868a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9247863247863248,
+                    "FN": 1397,
+                    "FP": 539,
+                    "IoU": 0.8600953895071543,
+                    "TN": 73385862,
+                    "TP": 11902,
+                    "n_pred": 12441,
+                    "n_ref": 13299
+                }
+            },
+            "prediction_file": "lidc_0869a.nii.gz",
+            "reference_file": "lidc_0869a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 32504472,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0873a.nii.gz",
+            "reference_file": "lidc_0873a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.13634915578209622,
+                    "FN": 28,
+                    "FP": 2683,
+                    "IoU": 0.07316239316239316,
+                    "TN": 69987678,
+                    "TP": 214,
+                    "n_pred": 2897,
+                    "n_ref": 242
+                }
+            },
+            "prediction_file": "lidc_0882a.nii.gz",
+            "reference_file": "lidc_0882a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 3,
+                    "IoU": 0.0,
+                    "TN": 96461596,
+                    "TP": 0,
+                    "n_pred": 3,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0883a.nii.gz",
+            "reference_file": "lidc_0883a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 32,
+                    "IoU": 0.0,
+                    "TN": 36436438,
+                    "TP": 0,
+                    "n_pred": 32,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0891a.nii.gz",
+            "reference_file": "lidc_0891a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8381725608917022,
+                    "FN": 1052,
+                    "FP": 1300,
+                    "IoU": 0.7214260334004501,
+                    "TN": 76011374,
+                    "TP": 6091,
+                    "n_pred": 7391,
+                    "n_ref": 7143
+                }
+            },
+            "prediction_file": "lidc_0893a.nii.gz",
+            "reference_file": "lidc_0893a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8156182212581344,
+                    "FN": 51,
+                    "FP": 34,
+                    "IoU": 0.6886446886446886,
+                    "TN": 71299553,
+                    "TP": 188,
+                    "n_pred": 222,
+                    "n_ref": 239
+                }
+            },
+            "prediction_file": "lidc_0898a.nii.gz",
+            "reference_file": "lidc_0898a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 228,
+                    "IoU": 0.0,
+                    "TN": 115867420,
+                    "TP": 0,
+                    "n_pred": 228,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0900a.nii.gz",
+            "reference_file": "lidc_0900a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6976127320954907,
+                    "FN": 767,
+                    "FP": 145,
+                    "IoU": 0.5356415478615071,
+                    "TN": 125039336,
+                    "TP": 1052,
+                    "n_pred": 1197,
+                    "n_ref": 1819
+                }
+            },
+            "prediction_file": "lidc_0902a.nii.gz",
+            "reference_file": "lidc_0902a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 33029893,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0903a.nii.gz",
+            "reference_file": "lidc_0903a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8221574344023324,
+                    "FN": 49,
+                    "FP": 12,
+                    "IoU": 0.698019801980198,
+                    "TN": 62646157,
+                    "TP": 141,
+                    "n_pred": 153,
+                    "n_ref": 190
+                }
+            },
+            "prediction_file": "lidc_0907a.nii.gz",
+            "reference_file": "lidc_0907a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 16,
+                    "IoU": 0.0,
+                    "TN": 132633816,
+                    "TP": 0,
+                    "n_pred": 16,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0909a.nii.gz",
+            "reference_file": "lidc_0909a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.1965088600899233,
+                    "FN": 6003,
+                    "FP": 73,
+                    "IoU": 0.10896025810236105,
+                    "TN": 30926173,
+                    "TP": 743,
+                    "n_pred": 816,
+                    "n_ref": 6746
+                }
+            },
+            "prediction_file": "lidc_0910a.nii.gz",
+            "reference_file": "lidc_0910a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8208469055374593,
+                    "FN": 33,
+                    "FP": 22,
+                    "IoU": 0.6961325966850829,
+                    "TN": 49018457,
+                    "TP": 126,
+                    "n_pred": 148,
+                    "n_ref": 159
+                }
+            },
+            "prediction_file": "lidc_0917a.nii.gz",
+            "reference_file": "lidc_0917a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 4,
+                    "IoU": 0.0,
+                    "TN": 36962150,
+                    "TP": 0,
+                    "n_pred": 4,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0918a.nii.gz",
+            "reference_file": "lidc_0918a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6205733558178752,
+                    "FN": 26,
+                    "FP": 199,
+                    "IoU": 0.44987775061124696,
+                    "TN": 108263009,
+                    "TP": 184,
+                    "n_pred": 383,
+                    "n_ref": 210
+                }
+            },
+            "prediction_file": "lidc_0922a.nii.gz",
+            "reference_file": "lidc_0922a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.03772241992882562,
+                    "FN": 142,
+                    "FP": 13378,
+                    "IoU": 0.01922379397896264,
+                    "TN": 87801048,
+                    "TP": 265,
+                    "n_pred": 13643,
+                    "n_ref": 407
+                }
+            },
+            "prediction_file": "lidc_0924a.nii.gz",
+            "reference_file": "lidc_0924a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.40102827763496146,
+                    "FN": 59,
+                    "FP": 174,
+                    "IoU": 0.2508038585209003,
+                    "TN": 67894373,
+                    "TP": 78,
+                    "n_pred": 252,
+                    "n_ref": 137
+                }
+            },
+            "prediction_file": "lidc_0929a.nii.gz",
+            "reference_file": "lidc_0929a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 26,
+                    "IoU": 0.0,
+                    "TN": 52690795,
+                    "TP": 0,
+                    "n_pred": 26,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0931a.nii.gz",
+            "reference_file": "lidc_0931a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7758793969849246,
+                    "FN": 430,
+                    "FP": 16,
+                    "IoU": 0.6338259441707718,
+                    "TN": 46920241,
+                    "TP": 772,
+                    "n_pred": 788,
+                    "n_ref": 1202
+                }
+            },
+            "prediction_file": "lidc_0933a.nii.gz",
+            "reference_file": "lidc_0933a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 3835,
+                    "FP": 58,
+                    "IoU": 0.0,
+                    "TN": 59501348,
+                    "TP": 0,
+                    "n_pred": 58,
+                    "n_ref": 3835
+                }
+            },
+            "prediction_file": "lidc_0936a.nii.gz",
+            "reference_file": "lidc_0936a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8292066167948583,
+                    "FN": 2116,
+                    "FP": 1126,
+                    "IoU": 0.7082433405327574,
+                    "TN": 64474558,
+                    "TP": 7870,
+                    "n_pred": 8996,
+                    "n_ref": 9986
+                }
+            },
+            "prediction_file": "lidc_0942a.nii.gz",
+            "reference_file": "lidc_0942a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5316455696202531,
+                    "FN": 23,
+                    "FP": 51,
+                    "IoU": 0.3620689655172414,
+                    "TN": 17039139,
+                    "TP": 42,
+                    "n_pred": 93,
+                    "n_ref": 65
+                }
+            },
+            "prediction_file": "lidc_0957a.nii.gz",
+            "reference_file": "lidc_0957a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8303249097472925,
+                    "FN": 44,
+                    "FP": 3,
+                    "IoU": 0.7098765432098766,
+                    "TN": 126090148,
+                    "TP": 115,
+                    "n_pred": 118,
+                    "n_ref": 159
+                }
+            },
+            "prediction_file": "lidc_0963a.nii.gz",
+            "reference_file": "lidc_0963a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7309236947791165,
+                    "FN": 4,
+                    "FP": 63,
+                    "IoU": 0.5759493670886076,
+                    "TN": 25949022,
+                    "TP": 91,
+                    "n_pred": 154,
+                    "n_ref": 95
+                }
+            },
+            "prediction_file": "lidc_0972a.nii.gz",
+            "reference_file": "lidc_0972a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8999151823579304,
+                    "FN": 172,
+                    "FP": 64,
+                    "IoU": 0.818041634541249,
+                    "TN": 50591550,
+                    "TP": 1061,
+                    "n_pred": 1125,
+                    "n_ref": 1233
+                }
+            },
+            "prediction_file": "lidc_0973a.nii.gz",
+            "reference_file": "lidc_0973a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8433392539964476,
+                    "FN": 271,
+                    "FP": 170,
+                    "IoU": 0.7291154791154791,
+                    "TN": 91703417,
+                    "TP": 1187,
+                    "n_pred": 1357,
+                    "n_ref": 1458
+                }
+            },
+            "prediction_file": "lidc_0978a.nii.gz",
+            "reference_file": "lidc_0978a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 290,
+                    "FP": 3,
+                    "IoU": 0.0,
+                    "TN": 117698033,
+                    "TP": 0,
+                    "n_pred": 3,
+                    "n_ref": 290
+                }
+            },
+            "prediction_file": "lidc_0981a.nii.gz",
+            "reference_file": "lidc_0981a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 506,
+                    "FP": 0,
+                    "IoU": 0.0,
+                    "TN": 33291209,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 506
+                }
+            },
+            "prediction_file": "lidc_0986a.nii.gz",
+            "reference_file": "lidc_0986a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8465829846582985,
+                    "FN": 12,
+                    "FP": 208,
+                    "IoU": 0.7339782345828295,
+                    "TN": 33028396,
+                    "TP": 607,
+                    "n_pred": 815,
+                    "n_ref": 619
+                }
+            },
+            "prediction_file": "lidc_0993a.nii.gz",
+            "reference_file": "lidc_0993a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 32505856,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0995a.nii.gz",
+            "reference_file": "lidc_0995a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 60553763,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "lidc_0996a.nii.gz",
+            "reference_file": "lidc_0996a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.43289371605896043,
+                    "FN": 625,
+                    "FP": 106,
+                    "IoU": 0.27623762376237626,
+                    "TN": 28042787,
+                    "TP": 279,
+                    "n_pred": 385,
+                    "n_ref": 904
+                }
+            },
+            "prediction_file": "lidc_0998a.nii.gz",
+            "reference_file": "lidc_0998a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.49361702127659574,
+                    "FN": 119,
+                    "FP": 0,
+                    "IoU": 0.327683615819209,
+                    "TN": 65531058,
+                    "TP": 58,
+                    "n_pred": 58,
+                    "n_ref": 177
+                }
+            },
+            "prediction_file": "lidc_0999a.nii.gz",
+            "reference_file": "lidc_0999a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8589341692789969,
+                    "FN": 45,
+                    "FP": 0,
+                    "IoU": 0.7527472527472527,
+                    "TN": 50854707,
+                    "TP": 137,
+                    "n_pred": 137,
+                    "n_ref": 182
+                }
+            },
+            "prediction_file": "lidc_1001a.nii.gz",
+            "reference_file": "lidc_1001a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6525345622119816,
+                    "FN": 224,
+                    "FP": 153,
+                    "IoU": 0.4842681258549932,
+                    "TN": 81780606,
+                    "TP": 354,
+                    "n_pred": 507,
+                    "n_ref": 578
+                }
+            },
+            "prediction_file": "lidc_1005a.nii.gz",
+            "reference_file": "lidc_1005a.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8894601542416453,
+                    "FN": 2,
+                    "FP": 41,
+                    "IoU": 0.8009259259259259,
+                    "TN": 85196364,
+                    "TP": 173,
+                    "n_pred": 214,
+                    "n_ref": 175
+                }
+            },
+            "prediction_file": "lidc_1006a.nii.gz",
+            "reference_file": "lidc_1006a.nii.gz"
+        }
+    ]
+}

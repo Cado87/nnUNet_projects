@@ -1,0 +1,3914 @@
+{
+  "n_cases": 150,
+  "errores": 0,
+  "shape_ok": 150,
+  "affine_maxdiff_max": 0.0,
+  "nref_exact_match": 150,
+  "nref_compared": 150,
+  "dice_diff_mean": 0.0,
+  "dice_diff_p95": 0.0,
+  "pct_ignore_mean": 0.0,
+  "n_nodule_components_total": 358,
+  "per_case": [
+    {
+      "case": "lidc_0001a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0001",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 5428,
+      "vox_label2": 400,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 6708.8,
+      "dice_vs_oof": 0.9336,
+      "hub_dice": 0.9336,
+      "hub_n_ref": 5428,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0004a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0004",
+      "shape": [
+        512,
+        512,
+        241
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.822,
+        0.822,
+        1.25
+      ],
+      "vox_label1": 73,
+      "vox_label2": 517,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 61.7,
+      "dice_vs_oof": 0.0688,
+      "hub_dice": 0.0688,
+      "hub_n_ref": 73,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0005a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0005",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.664,
+        0.664,
+        2.5
+      ],
+      "vox_label1": 210,
+      "vox_label2": 1638,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 231.5,
+      "dice_vs_oof": 0.8031,
+      "hub_dice": 0.8031,
+      "hub_n_ref": 210,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0011a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0011",
+      "shape": [
+        512,
+        512,
+        128
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.742,
+        0.742,
+        2.5
+      ],
+      "vox_label1": 911,
+      "vox_label2": 2160,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 7,
+      "gt_vol_mm3": 1254.5,
+      "dice_vs_oof": 0.8036,
+      "hub_dice": 0.8036,
+      "hub_n_ref": 911,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0018a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0018",
+      "shape": [
+        512,
+        512,
+        127
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.664,
+        0.664,
+        2.5
+      ],
+      "vox_label1": 3331,
+      "vox_label2": 222,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 4,
+      "gt_vol_mm3": 3672.2,
+      "dice_vs_oof": 0.9297,
+      "hub_dice": 0.9297,
+      "hub_n_ref": 3331,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0034a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0034",
+      "shape": [
+        512,
+        512,
+        265
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.67,
+        0.67,
+        1.25
+      ],
+      "vox_label1": 77,
+      "vox_label2": 1655,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 43.2,
+      "dice_vs_oof": 0.0032,
+      "hub_dice": 0.0032,
+      "hub_n_ref": 77,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0042a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0042",
+      "shape": [
+        512,
+        512,
+        123
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 480,
+      "vox_label2": 5975,
+      "pct_ignore": 0.02,
+      "n_nodule_components": 7,
+      "gt_vol_mm3": 593.3,
+      "dice_vs_oof": 0.8115,
+      "hub_dice": 0.8115,
+      "hub_n_ref": 480,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0048a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0048",
+      "shape": [
+        512,
+        512,
+        297
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.949,
+        0.949,
+        1.25
+      ],
+      "vox_label1": 787,
+      "vox_label2": 1024,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 886.4,
+      "dice_vs_oof": 0.6199,
+      "hub_dice": 0.6199,
+      "hub_n_ref": 787,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0054a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0054",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 1403,
+      "vox_label2": 1799,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 2140.8,
+      "dice_vs_oof": 0.9142,
+      "hub_dice": 0.9142,
+      "hub_n_ref": 1403,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0057a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0057",
+      "shape": [
+        512,
+        512,
+        245
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.73,
+        0.73,
+        1.25
+      ],
+      "vox_label1": 6242,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 4163.3,
+      "dice_vs_oof": 0.8614,
+      "hub_dice": 0.8614,
+      "hub_n_ref": 6242,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0061a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0061",
+      "shape": [
+        512,
+        512,
+        123
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.82,
+        0.82,
+        2.5
+      ],
+      "vox_label1": 13194,
+      "vox_label2": 20133,
+      "pct_ignore": 0.06,
+      "n_nodule_components": 5,
+      "gt_vol_mm3": 22196.0,
+      "dice_vs_oof": 0.896,
+      "hub_dice": 0.896,
+      "hub_n_ref": 13194,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0066a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0066",
+      "shape": [
+        512,
+        512,
+        733
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.637,
+        0.637,
+        0.5
+      ],
+      "vox_label1": 6782,
+      "vox_label2": 3904,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 1374.7,
+      "dice_vs_oof": 0.8327,
+      "hub_dice": 0.8327,
+      "hub_n_ref": 6782,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0071a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0071",
+      "shape": [
+        512,
+        512,
+        261
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.91,
+        0.91,
+        1.25
+      ],
+      "vox_label1": 0,
+      "vox_label2": 420,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 0,
+      "gt_vol_mm3": 0.0,
+      "dice_vs_oof": 0.0,
+      "hub_dice": 0.0,
+      "hub_n_ref": 0,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0074a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0074",
+      "shape": [
+        512,
+        512,
+        109
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 1827,
+      "vox_label2": 336,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 2258.1,
+      "dice_vs_oof": 0.8203,
+      "hub_dice": 0.8203,
+      "hub_n_ref": 1827,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0091a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0091",
+      "shape": [
+        512,
+        512,
+        197
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.859,
+        0.859,
+        1.25
+      ],
+      "vox_label1": 1057,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 5,
+      "gt_vol_mm3": 975.8,
+      "dice_vs_oof": 0.89,
+      "hub_dice": 0.89,
+      "hub_n_ref": 1057,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0102a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0102",
+      "shape": [
+        512,
+        512,
+        143
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.977,
+        0.977,
+        2.5
+      ],
+      "vox_label1": 34,
+      "vox_label2": 951,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 81.1,
+      "dice_vs_oof": 0.5893,
+      "hub_dice": 0.5893,
+      "hub_n_ref": 34,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0105a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0105",
+      "shape": [
+        512,
+        512,
+        154
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.664,
+        0.664,
+        2.5
+      ],
+      "vox_label1": 34,
+      "vox_label2": 1880,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 37.5,
+      "dice_vs_oof": 0.0983,
+      "hub_dice": 0.0983,
+      "hub_n_ref": 34,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0107a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0107",
+      "shape": [
+        512,
+        512,
+        136
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.644,
+        0.644,
+        2.0
+      ],
+      "vox_label1": 274,
+      "vox_label2": 1952,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 227.3,
+      "dice_vs_oof": 0.8286,
+      "hub_dice": 0.8286,
+      "hub_n_ref": 274,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0110a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0110",
+      "shape": [
+        512,
+        512,
+        125
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.73,
+        0.73,
+        3.0
+      ],
+      "vox_label1": 324,
+      "vox_label2": 259,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 518.6,
+      "dice_vs_oof": 0.7938,
+      "hub_dice": 0.7938,
+      "hub_n_ref": 324,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0112a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0112",
+      "shape": [
+        512,
+        512,
+        123
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 1009,
+      "vox_label2": 431,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 1247.1,
+      "dice_vs_oof": 0.8843,
+      "hub_dice": 0.8843,
+      "hub_n_ref": 1009,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0116a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0116",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.977,
+        0.977,
+        2.5
+      ],
+      "vox_label1": 1554,
+      "vox_label2": 721,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 3705.0,
+      "dice_vs_oof": 0.8903,
+      "hub_dice": 0.8903,
+      "hub_n_ref": 1554,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0118a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0118",
+      "shape": [
+        512,
+        512,
+        265
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.883,
+        0.883,
+        1.25
+      ],
+      "vox_label1": 314,
+      "vox_label2": 2135,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 5,
+      "gt_vol_mm3": 305.9,
+      "dice_vs_oof": 0.7388,
+      "hub_dice": 0.7388,
+      "hub_n_ref": 314,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0128a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0128",
+      "shape": [
+        512,
+        512,
+        257
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.852,
+        0.852,
+        1.25
+      ],
+      "vox_label1": 767,
+      "vox_label2": 1950,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 695.2,
+      "dice_vs_oof": 0.6781,
+      "hub_dice": 0.6781,
+      "hub_n_ref": 767,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0131a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0131",
+      "shape": [
+        512,
+        512,
+        197
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        1.25
+      ],
+      "vox_label1": 452,
+      "vox_label2": 661,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 279.3,
+      "dice_vs_oof": 0.025,
+      "hub_dice": 0.025,
+      "hub_n_ref": 452,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0134a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0134",
+      "shape": [
+        512,
+        512,
+        118
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.705,
+        0.705,
+        3.0
+      ],
+      "vox_label1": 769,
+      "vox_label2": 423,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 1146.6,
+      "dice_vs_oof": 0.8709,
+      "hub_dice": 0.8709,
+      "hub_n_ref": 769,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0136a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0136",
+      "shape": [
+        512,
+        512,
+        153
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.836,
+        0.836,
+        3.0
+      ],
+      "vox_label1": 830,
+      "vox_label2": 3461,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 9,
+      "gt_vol_mm3": 1740.0,
+      "dice_vs_oof": 0.4105,
+      "hub_dice": 0.4105,
+      "hub_n_ref": 830,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0137a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0137",
+      "shape": [
+        512,
+        512,
+        145
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 3103,
+      "vox_label2": 88,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 4734.8,
+      "dice_vs_oof": 0.3637,
+      "hub_dice": 0.3637,
+      "hub_n_ref": 3103,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0139a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0139",
+      "shape": [
+        512,
+        512,
+        114
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 16561,
+      "vox_label2": 906,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 20468.8,
+      "dice_vs_oof": 0.8724,
+      "hub_dice": 0.8724,
+      "hub_n_ref": 16561,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0145a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0145",
+      "shape": [
+        512,
+        512,
+        139
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 217,
+      "vox_label2": 878,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 331.1,
+      "dice_vs_oof": 0.5324,
+      "hub_dice": 0.5324,
+      "hub_n_ref": 217,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0151a",
+      "fold": 0,
+      "patient_id": "LIDC-IDRI-0151",
+      "shape": [
+        512,
+        512,
+        111
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.574,
+        0.574,
+        3.0
+      ],
+      "vox_label1": 308,
+      "vox_label2": 182,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 304.7,
+      "dice_vs_oof": 0.9136,
+      "hub_dice": 0.9136,
+      "hub_n_ref": 308,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0007a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0007",
+      "shape": [
+        512,
+        512,
+        145
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 5110,
+      "vox_label2": 5473,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 7797.2,
+      "dice_vs_oof": 0.8552,
+      "hub_dice": 0.8552,
+      "hub_n_ref": 5110,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0008a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0008",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 137,
+      "vox_label2": 142,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 209.0,
+      "dice_vs_oof": 0.0189,
+      "hub_dice": 0.0189,
+      "hub_n_ref": 137,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0009a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0009",
+      "shape": [
+        512,
+        512,
+        256
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        1.25
+      ],
+      "vox_label1": 0,
+      "vox_label2": 2905,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 0,
+      "gt_vol_mm3": 0.0,
+      "dice_vs_oof": 0.0,
+      "hub_dice": 0.0,
+      "hub_n_ref": 0,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0012a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0012",
+      "shape": [
+        512,
+        512,
+        128
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.742,
+        0.742,
+        2.5
+      ],
+      "vox_label1": 1365,
+      "vox_label2": 1521,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 10,
+      "gt_vol_mm3": 1879.8,
+      "dice_vs_oof": 0.8158,
+      "hub_dice": 0.8158,
+      "hub_n_ref": 1365,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0021a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0021",
+      "shape": [
+        512,
+        512,
+        149
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.742,
+        0.742,
+        2.5
+      ],
+      "vox_label1": 249,
+      "vox_label2": 2482,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 342.9,
+      "dice_vs_oof": 0.1324,
+      "hub_dice": 0.1324,
+      "hub_n_ref": 249,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0022a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0022",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 0,
+      "vox_label2": 23239,
+      "pct_ignore": 0.07,
+      "n_nodule_components": 0,
+      "gt_vol_mm3": 0.0,
+      "dice_vs_oof": 0.0,
+      "hub_dice": 0.0,
+      "hub_n_ref": 0,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0023a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0023",
+      "shape": [
+        512,
+        512,
+        137
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.742,
+        0.742,
+        2.5
+      ],
+      "vox_label1": 5030,
+      "vox_label2": 94,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 6926.9,
+      "dice_vs_oof": 0.8697,
+      "hub_dice": 0.8697,
+      "hub_n_ref": 5030,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0028a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0028",
+      "shape": [
+        512,
+        512,
+        141
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.664,
+        0.664,
+        2.5
+      ],
+      "vox_label1": 0,
+      "vox_label2": 111,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 0,
+      "gt_vol_mm3": 0.0,
+      "dice_vs_oof": 0.0,
+      "hub_dice": 0.0,
+      "hub_n_ref": 0,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0031a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0031",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.859,
+        0.859,
+        2.5
+      ],
+      "vox_label1": 1349,
+      "vox_label2": 1364,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 2490.7,
+      "dice_vs_oof": 0.8344,
+      "hub_dice": 0.8344,
+      "hub_n_ref": 1349,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0032a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0032",
+      "shape": [
+        512,
+        512,
+        249
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.963,
+        0.963,
+        1.25
+      ],
+      "vox_label1": 0,
+      "vox_label2": 328,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 0,
+      "gt_vol_mm3": 0.0,
+      "dice_vs_oof": null,
+      "hub_dice": null,
+      "hub_n_ref": 0,
+      "dice_diff_vs_hub": null
+    },
+    {
+      "case": "lidc_0036a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0036",
+      "shape": [
+        512,
+        512,
+        273
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.74,
+        0.74,
+        1.25
+      ],
+      "vox_label1": 424,
+      "vox_label2": 1462,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 290.4,
+      "dice_vs_oof": 0.8859,
+      "hub_dice": 0.8859,
+      "hub_n_ref": 424,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0047a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0047",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 625,
+      "vox_label2": 116,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 953.7,
+      "dice_vs_oof": 0.8569,
+      "hub_dice": 0.8569,
+      "hub_n_ref": 625,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0055a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0055",
+      "shape": [
+        512,
+        512,
+        139
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 1398,
+      "vox_label2": 900,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 6,
+      "gt_vol_mm3": 1727.9,
+      "dice_vs_oof": 0.7675,
+      "hub_dice": 0.7675,
+      "hub_n_ref": 1398,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0056a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0056",
+      "shape": [
+        512,
+        512,
+        245
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.826,
+        0.826,
+        1.25
+      ],
+      "vox_label1": 665,
+      "vox_label2": 366,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 567.4,
+      "dice_vs_oof": 0.8581,
+      "hub_dice": 0.8581,
+      "hub_n_ref": 665,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0058a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0058",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 7539,
+      "vox_label2": 309,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 9317.9,
+      "dice_vs_oof": 0.8555,
+      "hub_dice": 0.8555,
+      "hub_n_ref": 7539,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0062a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0062",
+      "shape": [
+        512,
+        512,
+        117
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 0,
+      "vox_label2": 137,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 0,
+      "gt_vol_mm3": 0.0,
+      "dice_vs_oof": 0.0,
+      "hub_dice": 0.0,
+      "hub_n_ref": 0,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0063a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0063",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 710,
+      "vox_label2": 1006,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 1083.4,
+      "dice_vs_oof": 0.7667,
+      "hub_dice": 0.7667,
+      "hub_n_ref": 710,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0065a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0065",
+      "shape": [
+        512,
+        512,
+        237
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.871,
+        0.871,
+        1.25
+      ],
+      "vox_label1": 38,
+      "vox_label2": 635,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 36.0,
+      "dice_vs_oof": 0.8267,
+      "hub_dice": 0.8267,
+      "hub_n_ref": 38,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0068a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0068",
+      "shape": [
+        512,
+        512,
+        261
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.684,
+        0.684,
+        1.25
+      ],
+      "vox_label1": 2831,
+      "vox_label2": 253,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 6,
+      "gt_vol_mm3": 1653.7,
+      "dice_vs_oof": 0.8873,
+      "hub_dice": 0.8873,
+      "hub_n_ref": 2831,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0069a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0069",
+      "shape": [
+        512,
+        512,
+        136
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.741,
+        0.741,
+        2.0
+      ],
+      "vox_label1": 2150,
+      "vox_label2": 631,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 2361.0,
+      "dice_vs_oof": 0.8909,
+      "hub_dice": 0.8909,
+      "hub_n_ref": 2150,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0076a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0076",
+      "shape": [
+        512,
+        512,
+        297
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.787,
+        0.787,
+        1.25
+      ],
+      "vox_label1": 566,
+      "vox_label2": 505,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 438.3,
+      "dice_vs_oof": 0.8524,
+      "hub_dice": 0.8524,
+      "hub_n_ref": 566,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0083a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0083",
+      "shape": [
+        512,
+        512,
+        218
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.82,
+        0.82,
+        1.25
+      ],
+      "vox_label1": 179,
+      "vox_label2": 184,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 150.6,
+      "dice_vs_oof": 0.8721,
+      "hub_dice": 0.8721,
+      "hub_n_ref": 179,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0088a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0088",
+      "shape": [
+        512,
+        512,
+        241
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.609,
+        0.609,
+        1.25
+      ],
+      "vox_label1": 462,
+      "vox_label2": 784,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 214.4,
+      "dice_vs_oof": 0.1811,
+      "hub_dice": 0.1811,
+      "hub_n_ref": 462,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0100a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0100",
+      "shape": [
+        512,
+        512,
+        269
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.877,
+        0.877,
+        1.25
+      ],
+      "vox_label1": 0,
+      "vox_label2": 113,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 0,
+      "gt_vol_mm3": 0.0,
+      "dice_vs_oof": 0.0,
+      "hub_dice": 0.0,
+      "hub_n_ref": 0,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0101a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0101",
+      "shape": [
+        512,
+        512,
+        150
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.627,
+        0.627,
+        3.0
+      ],
+      "vox_label1": 62,
+      "vox_label2": 539,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 73.1,
+      "dice_vs_oof": 0.0923,
+      "hub_dice": 0.0923,
+      "hub_n_ref": 62,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0115a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0115",
+      "shape": [
+        512,
+        512,
+        112
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.573,
+        0.573,
+        3.0
+      ],
+      "vox_label1": 2583,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 2544.2,
+      "dice_vs_oof": 0.9464,
+      "hub_dice": 0.9464,
+      "hub_n_ref": 2583,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0120a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0120",
+      "shape": [
+        512,
+        512,
+        183
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.946,
+        0.946,
+        2.0
+      ],
+      "vox_label1": 2650,
+      "vox_label2": 274,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 4,
+      "gt_vol_mm3": 4743.1,
+      "dice_vs_oof": 0.2867,
+      "hub_dice": 0.2867,
+      "hub_n_ref": 2650,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0124a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0124",
+      "shape": [
+        512,
+        512,
+        117
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 721,
+      "vox_label2": 5505,
+      "pct_ignore": 0.02,
+      "n_nodule_components": 9,
+      "gt_vol_mm3": 1100.2,
+      "dice_vs_oof": 0.8763,
+      "hub_dice": 0.8763,
+      "hub_n_ref": 721,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0129a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0129",
+      "shape": [
+        512,
+        512,
+        253
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.742,
+        0.742,
+        1.25
+      ],
+      "vox_label1": 4229,
+      "vox_label2": 2050,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 13,
+      "gt_vol_mm3": 2911.9,
+      "dice_vs_oof": 0.9101,
+      "hub_dice": 0.9101,
+      "hub_n_ref": 4229,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0135a",
+      "fold": 1,
+      "patient_id": "LIDC-IDRI-0135",
+      "shape": [
+        512,
+        512,
+        127
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.859,
+        0.859,
+        2.5
+      ],
+      "vox_label1": 484,
+      "vox_label2": 314,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 6,
+      "gt_vol_mm3": 893.6,
+      "dice_vs_oof": 0.8632,
+      "hub_dice": 0.8632,
+      "hub_n_ref": 484,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0003a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0003",
+      "shape": [
+        512,
+        512,
+        140
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.82,
+        0.82,
+        2.5
+      ],
+      "vox_label1": 4206,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 7075.7,
+      "dice_vs_oof": 0.821,
+      "hub_dice": 0.821,
+      "hub_n_ref": 4206,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0010a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0010",
+      "shape": [
+        512,
+        512,
+        277
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.879,
+        0.879,
+        1.25
+      ],
+      "vox_label1": 230,
+      "vox_label2": 814,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 222.1,
+      "dice_vs_oof": 0.6903,
+      "hub_dice": 0.6903,
+      "hub_n_ref": 230,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0014a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0014",
+      "shape": [
+        512,
+        512,
+        114
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.664,
+        0.664,
+        2.5
+      ],
+      "vox_label1": 1342,
+      "vox_label2": 290,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 1479.5,
+      "dice_vs_oof": 0.9452,
+      "hub_dice": 0.9452,
+      "hub_n_ref": 1342,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0019a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0019",
+      "shape": [
+        512,
+        512,
+        305
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.807,
+        0.807,
+        1.25
+      ],
+      "vox_label1": 4592,
+      "vox_label2": 435,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 3734.8,
+      "dice_vs_oof": 0.8116,
+      "hub_dice": 0.8116,
+      "hub_n_ref": 4592,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0020a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0020",
+      "shape": [
+        512,
+        512,
+        225
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.828,
+        0.828,
+        1.25
+      ],
+      "vox_label1": 136,
+      "vox_label2": 13412,
+      "pct_ignore": 0.02,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 116.6,
+      "dice_vs_oof": 0.672,
+      "hub_dice": 0.672,
+      "hub_n_ref": 136,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0025a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0025",
+      "shape": [
+        512,
+        512,
+        265
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.943,
+        0.943,
+        1.25
+      ],
+      "vox_label1": 0,
+      "vox_label2": 967,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 0,
+      "gt_vol_mm3": 0.0,
+      "dice_vs_oof": null,
+      "hub_dice": null,
+      "hub_n_ref": 0,
+      "dice_diff_vs_hub": null
+    },
+    {
+      "case": "lidc_0026a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0026",
+      "shape": [
+        512,
+        512,
+        257
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.787,
+        0.787,
+        1.25
+      ],
+      "vox_label1": 31,
+      "vox_label2": 5144,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 24.0,
+      "dice_vs_oof": 0.7937,
+      "hub_dice": 0.7937,
+      "hub_n_ref": 31,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0029a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0029",
+      "shape": [
+        512,
+        512,
+        273
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.879,
+        0.879,
+        1.25
+      ],
+      "vox_label1": 0,
+      "vox_label2": 15756,
+      "pct_ignore": 0.02,
+      "n_nodule_components": 0,
+      "gt_vol_mm3": 0.0,
+      "dice_vs_oof": 0.0,
+      "hub_dice": 0.0,
+      "hub_n_ref": 0,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0041a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0041",
+      "shape": [
+        512,
+        512,
+        149
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.82,
+        0.82,
+        2.5
+      ],
+      "vox_label1": 1685,
+      "vox_label2": 824,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 2834.6,
+      "dice_vs_oof": 0.9222,
+      "hub_dice": 0.9222,
+      "hub_n_ref": 1685,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0049a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0049",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.645,
+        0.645,
+        2.5
+      ],
+      "vox_label1": 1223,
+      "vox_label2": 6842,
+      "pct_ignore": 0.02,
+      "n_nodule_components": 12,
+      "gt_vol_mm3": 1270.1,
+      "dice_vs_oof": 0.4648,
+      "hub_dice": 0.4648,
+      "hub_n_ref": 1223,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0053a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0053",
+      "shape": [
+        512,
+        512,
+        111
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 5335,
+      "vox_label2": 206,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 6593.9,
+      "dice_vs_oof": 0.9267,
+      "hub_dice": 0.9267,
+      "hub_n_ref": 5335,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0067a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0067",
+      "shape": [
+        512,
+        512,
+        244
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        1.25
+      ],
+      "vox_label1": 991,
+      "vox_label2": 1114,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 4,
+      "gt_vol_mm3": 756.1,
+      "dice_vs_oof": 0.9039,
+      "hub_dice": 0.9039,
+      "hub_n_ref": 991,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0075a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0075",
+      "shape": [
+        512,
+        512,
+        257
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.922,
+        0.922,
+        1.25
+      ],
+      "vox_label1": 8798,
+      "vox_label2": 2306,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 9346.3,
+      "dice_vs_oof": 0.8644,
+      "hub_dice": 0.8644,
+      "hub_n_ref": 8798,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0085a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0085",
+      "shape": [
+        512,
+        512,
+        267
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.805,
+        0.805,
+        1.25
+      ],
+      "vox_label1": 60,
+      "vox_label2": 1270,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 48.6,
+      "dice_vs_oof": 0.7879,
+      "hub_dice": 0.7879,
+      "hub_n_ref": 60,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0086a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0086",
+      "shape": [
+        512,
+        512,
+        246
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.74,
+        0.74,
+        1.5
+      ],
+      "vox_label1": 98,
+      "vox_label2": 967,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 80.5,
+      "dice_vs_oof": 0.0303,
+      "hub_dice": 0.0303,
+      "hub_n_ref": 98,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0090a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0090",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 78,
+      "vox_label2": 328,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 96.4,
+      "dice_vs_oof": 0.8696,
+      "hub_dice": 0.8696,
+      "hub_n_ref": 78,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0094a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0094",
+      "shape": [
+        512,
+        512,
+        385
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.736,
+        0.736,
+        1.0
+      ],
+      "vox_label1": 6845,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 3711.2,
+      "dice_vs_oof": 0.9015,
+      "hub_dice": 0.9015,
+      "hub_n_ref": 6845,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0096a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0096",
+      "shape": [
+        512,
+        512,
+        127
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 218,
+      "vox_label2": 431,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 269.4,
+      "dice_vs_oof": 0.8242,
+      "hub_dice": 0.8242,
+      "hub_n_ref": 218,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0098a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0098",
+      "shape": [
+        512,
+        512,
+        104
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.637,
+        0.637,
+        3.0
+      ],
+      "vox_label1": 472,
+      "vox_label2": 157,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 574.1,
+      "dice_vs_oof": 0.8183,
+      "hub_dice": 0.8183,
+      "hub_n_ref": 472,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0103a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0103",
+      "shape": [
+        512,
+        512,
+        111
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.633,
+        0.633,
+        3.0
+      ],
+      "vox_label1": 82,
+      "vox_label2": 596,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 98.5,
+      "dice_vs_oof": 0.3715,
+      "hub_dice": 0.3715,
+      "hub_n_ref": 82,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0104a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0104",
+      "shape": [
+        512,
+        512,
+        105
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.644,
+        0.644,
+        3.0
+      ],
+      "vox_label1": 1362,
+      "vox_label2": 390,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 1694.6,
+      "dice_vs_oof": 0.9145,
+      "hub_dice": 0.9145,
+      "hub_n_ref": 1362,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0111a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0111",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 4316,
+      "vox_label2": 4245,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 4,
+      "gt_vol_mm3": 5334.4,
+      "dice_vs_oof": 0.8723,
+      "hub_dice": 0.8723,
+      "hub_n_ref": 4316,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0113a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0113",
+      "shape": [
+        512,
+        512,
+        145
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.82,
+        0.82,
+        2.5
+      ],
+      "vox_label1": 98,
+      "vox_label2": 133,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 164.9,
+      "dice_vs_oof": 0.7531,
+      "hub_dice": 0.7531,
+      "hub_n_ref": 98,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0121a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0121",
+      "shape": [
+        512,
+        512,
+        277
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.918,
+        0.918,
+        1.25
+      ],
+      "vox_label1": 1854,
+      "vox_label2": 836,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 1952.9,
+      "dice_vs_oof": 0.859,
+      "hub_dice": 0.859,
+      "hub_n_ref": 1854,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0138a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0138",
+      "shape": [
+        512,
+        512,
+        273
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.879,
+        0.879,
+        1.25
+      ],
+      "vox_label1": 0,
+      "vox_label2": 13013,
+      "pct_ignore": 0.02,
+      "n_nodule_components": 0,
+      "gt_vol_mm3": 0.0,
+      "dice_vs_oof": 0.0,
+      "hub_dice": 0.0,
+      "hub_n_ref": 0,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0149a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0149",
+      "shape": [
+        512,
+        512,
+        143
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 230,
+      "vox_label2": 3972,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 351.0,
+      "dice_vs_oof": 0.8255,
+      "hub_dice": 0.8255,
+      "hub_n_ref": 230,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0153a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0153",
+      "shape": [
+        512,
+        512,
+        139
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.898,
+        0.898,
+        2.5
+      ],
+      "vox_label1": 2030,
+      "vox_label2": 208,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 4096.5,
+      "dice_vs_oof": 0.9449,
+      "hub_dice": 0.9449,
+      "hub_n_ref": 2030,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0155a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0155",
+      "shape": [
+        512,
+        512,
+        238
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        1.25
+      ],
+      "vox_label1": 66,
+      "vox_label2": 329,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 50.4,
+      "dice_vs_oof": 0.0,
+      "hub_dice": 0.0,
+      "hub_n_ref": 66,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0158a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0158",
+      "shape": [
+        512,
+        512,
+        251
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.809,
+        0.809,
+        1.25
+      ],
+      "vox_label1": 523,
+      "vox_label2": 2742,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 427.4,
+      "dice_vs_oof": 0.3783,
+      "hub_dice": 0.3783,
+      "hub_n_ref": 523,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0161a",
+      "fold": 2,
+      "patient_id": "LIDC-IDRI-0161",
+      "shape": [
+        512,
+        512,
+        251
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.82,
+        0.82,
+        1.25
+      ],
+      "vox_label1": 623,
+      "vox_label2": 6110,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 524.0,
+      "dice_vs_oof": 0.8105,
+      "hub_dice": 0.8105,
+      "hub_n_ref": 623,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0002a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0002",
+      "shape": [
+        512,
+        512,
+        261
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.682,
+        0.682,
+        1.25
+      ],
+      "vox_label1": 8694,
+      "vox_label2": 2777,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 5049.4,
+      "dice_vs_oof": 0.0,
+      "hub_dice": 0.0,
+      "hub_n_ref": 8694,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0013a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0013",
+      "shape": [
+        512,
+        512,
+        125
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.586,
+        0.586,
+        2.5
+      ],
+      "vox_label1": 2595,
+      "vox_label2": 5152,
+      "pct_ignore": 0.02,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 2227.3,
+      "dice_vs_oof": 0.3746,
+      "hub_dice": 0.3746,
+      "hub_n_ref": 2595,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0015a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0015",
+      "shape": [
+        512,
+        512,
+        209
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.693,
+        0.693,
+        1.25
+      ],
+      "vox_label1": 5307,
+      "vox_label2": 268,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 3189.2,
+      "dice_vs_oof": 0.8777,
+      "hub_dice": 0.8777,
+      "hub_n_ref": 5307,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0016a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0016",
+      "shape": [
+        512,
+        512,
+        141
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.586,
+        0.586,
+        2.5
+      ],
+      "vox_label1": 4072,
+      "vox_label2": 1854,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 5,
+      "gt_vol_mm3": 3495.0,
+      "dice_vs_oof": 0.8885,
+      "hub_dice": 0.8885,
+      "hub_n_ref": 4072,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0017a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0017",
+      "shape": [
+        512,
+        512,
+        238
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.729,
+        0.729,
+        1.25
+      ],
+      "vox_label1": 179,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 118.8,
+      "dice_vs_oof": 0.7277,
+      "hub_dice": 0.7277,
+      "hub_n_ref": 179,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0027a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0027",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.859,
+        0.859,
+        2.5
+      ],
+      "vox_label1": 676,
+      "vox_label2": 526,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 6,
+      "gt_vol_mm3": 1248.1,
+      "dice_vs_oof": 0.7863,
+      "hub_dice": 0.7863,
+      "hub_n_ref": 676,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0038a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0038",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.664,
+        0.664,
+        2.5
+      ],
+      "vox_label1": 0,
+      "vox_label2": 528,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 0,
+      "gt_vol_mm3": 0.0,
+      "dice_vs_oof": null,
+      "hub_dice": null,
+      "hub_n_ref": 0,
+      "dice_diff_vs_hub": null
+    },
+    {
+      "case": "lidc_0039a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0039",
+      "shape": [
+        512,
+        512,
+        281
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.816,
+        0.816,
+        1.25
+      ],
+      "vox_label1": 756,
+      "vox_label2": 145,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 5,
+      "gt_vol_mm3": 629.9,
+      "dice_vs_oof": 0.7948,
+      "hub_dice": 0.7948,
+      "hub_n_ref": 756,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0040a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0040",
+      "shape": [
+        512,
+        512,
+        121
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.664,
+        0.664,
+        2.5
+      ],
+      "vox_label1": 94,
+      "vox_label2": 2127,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 103.6,
+      "dice_vs_oof": 0.8021,
+      "hub_dice": 0.8021,
+      "hub_n_ref": 94,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0043a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0043",
+      "shape": [
+        512,
+        512,
+        113
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.742,
+        0.742,
+        2.5
+      ],
+      "vox_label1": 2751,
+      "vox_label2": 126,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 3788.4,
+      "dice_vs_oof": 0.699,
+      "hub_dice": 0.699,
+      "hub_n_ref": 2751,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0045a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0045",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.664,
+        0.664,
+        2.5
+      ],
+      "vox_label1": 3436,
+      "vox_label2": 7931,
+      "pct_ignore": 0.02,
+      "n_nodule_components": 8,
+      "gt_vol_mm3": 3788.0,
+      "dice_vs_oof": 0.7286,
+      "hub_dice": 0.7286,
+      "hub_n_ref": 3436,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0046a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0046",
+      "shape": [
+        512,
+        512,
+        128
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.742,
+        0.742,
+        2.5
+      ],
+      "vox_label1": 527,
+      "vox_label2": 3619,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 6,
+      "gt_vol_mm3": 725.7,
+      "dice_vs_oof": 0.4293,
+      "hub_dice": 0.4293,
+      "hub_n_ref": 527,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0050a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0050",
+      "shape": [
+        512,
+        512,
+        139
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 5017,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 7655.3,
+      "dice_vs_oof": 0.9231,
+      "hub_dice": 0.9231,
+      "hub_n_ref": 5017,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0051a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0051",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.938,
+        0.938,
+        2.5
+      ],
+      "vox_label1": 1136,
+      "vox_label2": 1111,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 2496.1,
+      "dice_vs_oof": 0.8454,
+      "hub_dice": 0.8454,
+      "hub_n_ref": 1136,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0052a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0052",
+      "shape": [
+        512,
+        512,
+        272
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.742,
+        0.742,
+        1.25
+      ],
+      "vox_label1": 2866,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 1973.4,
+      "dice_vs_oof": 0.2732,
+      "hub_dice": 0.2732,
+      "hub_n_ref": 2866,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0072a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0072",
+      "shape": [
+        512,
+        512,
+        305
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.732,
+        0.732,
+        1.25
+      ],
+      "vox_label1": 12014,
+      "vox_label2": 428,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 8056.0,
+      "dice_vs_oof": 0.8443,
+      "hub_dice": 0.8443,
+      "hub_n_ref": 12014,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0080a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0080",
+      "shape": [
+        512,
+        512,
+        257
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        1.25
+      ],
+      "vox_label1": 12811,
+      "vox_label2": 1008,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 9774.0,
+      "dice_vs_oof": 0.268,
+      "hub_dice": 0.268,
+      "hub_n_ref": 12811,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0081a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0081",
+      "shape": [
+        512,
+        512,
+        126
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.859,
+        0.859,
+        2.5
+      ],
+      "vox_label1": 2108,
+      "vox_label2": 168,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 3892.0,
+      "dice_vs_oof": 0.8873,
+      "hub_dice": 0.8873,
+      "hub_n_ref": 2108,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0089a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0089",
+      "shape": [
+        512,
+        512,
+        147
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.82,
+        0.82,
+        2.5
+      ],
+      "vox_label1": 5131,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 8631.8,
+      "dice_vs_oof": 0.9116,
+      "hub_dice": 0.9116,
+      "hub_n_ref": 5131,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0099a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0099",
+      "shape": [
+        512,
+        512,
+        194
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        1.25
+      ],
+      "vox_label1": 341,
+      "vox_label2": 3156,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 260.2,
+      "dice_vs_oof": 0.8187,
+      "hub_dice": 0.8187,
+      "hub_n_ref": 341,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0114a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0114",
+      "shape": [
+        512,
+        512,
+        214
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.879,
+        0.879,
+        1.25
+      ],
+      "vox_label1": 562,
+      "vox_label2": 114,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 542.7,
+      "dice_vs_oof": 0.8857,
+      "hub_dice": 0.8857,
+      "hub_n_ref": 562,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0123a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0123",
+      "shape": [
+        512,
+        512,
+        219
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.859,
+        0.859,
+        1.25
+      ],
+      "vox_label1": 100,
+      "vox_label2": 204,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 92.3,
+      "dice_vs_oof": 0.6367,
+      "hub_dice": 0.6367,
+      "hub_n_ref": 100,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0132a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0132",
+      "shape": [
+        512,
+        512,
+        127
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.537,
+        0.537,
+        3.0
+      ],
+      "vox_label1": 3713,
+      "vox_label2": 5682,
+      "pct_ignore": 0.02,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 3213.5,
+      "dice_vs_oof": 0.9261,
+      "hub_dice": 0.9261,
+      "hub_n_ref": 3713,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0133a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0133",
+      "shape": [
+        512,
+        512,
+        238
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.742,
+        0.742,
+        1.25
+      ],
+      "vox_label1": 3270,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 2251.6,
+      "dice_vs_oof": 0.7244,
+      "hub_dice": 0.7244,
+      "hub_n_ref": 3270,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0141a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0141",
+      "shape": [
+        512,
+        512,
+        368
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.623,
+        0.623,
+        1.0
+      ],
+      "vox_label1": 20840,
+      "vox_label2": 1438,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 4,
+      "gt_vol_mm3": 8089.8,
+      "dice_vs_oof": 0.8897,
+      "hub_dice": 0.8897,
+      "hub_n_ref": 20840,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0142a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0142",
+      "shape": [
+        512,
+        512,
+        333
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.775,
+        0.775,
+        1.0
+      ],
+      "vox_label1": 923,
+      "vox_label2": 801,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 4,
+      "gt_vol_mm3": 554.9,
+      "dice_vs_oof": 0.8277,
+      "hub_dice": 0.8277,
+      "hub_n_ref": 923,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0143a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0143",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.664,
+        0.664,
+        2.5
+      ],
+      "vox_label1": 0,
+      "vox_label2": 260,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 0,
+      "gt_vol_mm3": 0.0,
+      "dice_vs_oof": null,
+      "hub_dice": null,
+      "hub_n_ref": 0,
+      "dice_diff_vs_hub": null
+    },
+    {
+      "case": "lidc_0146a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0146",
+      "shape": [
+        512,
+        512,
+        309
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.918,
+        0.918,
+        1.25
+      ],
+      "vox_label1": 1405,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 1479.9,
+      "dice_vs_oof": 0.9268,
+      "hub_dice": 0.9268,
+      "hub_n_ref": 1405,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0152a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0152",
+      "shape": [
+        512,
+        512,
+        135
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 275,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 419.6,
+      "dice_vs_oof": 0.8889,
+      "hub_dice": 0.8889,
+      "hub_n_ref": 275,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0162a",
+      "fold": 3,
+      "patient_id": "LIDC-IDRI-0162",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 354,
+      "vox_label2": 985,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 540.2,
+      "dice_vs_oof": 0.8033,
+      "hub_dice": 0.8033,
+      "hub_n_ref": 354,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0006a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0006",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.625,
+        0.625,
+        2.5
+      ],
+      "vox_label1": 210,
+      "vox_label2": 5007,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 205.1,
+      "dice_vs_oof": 0.6157,
+      "hub_dice": 0.6157,
+      "hub_n_ref": 210,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0024a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0024",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 1055,
+      "vox_label2": 71,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 4,
+      "gt_vol_mm3": 1609.8,
+      "dice_vs_oof": 0.7653,
+      "hub_dice": 0.7653,
+      "hub_n_ref": 1055,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0030a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0030",
+      "shape": [
+        512,
+        512,
+        119
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 147,
+      "vox_label2": 2373,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 181.7,
+      "dice_vs_oof": 0.8267,
+      "hub_dice": 0.8267,
+      "hub_n_ref": 147,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0033a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0033",
+      "shape": [
+        512,
+        512,
+        137
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 179,
+      "vox_label2": 3082,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 273.1,
+      "dice_vs_oof": 0.8986,
+      "hub_dice": 0.8986,
+      "hub_n_ref": 179,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0035a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0035",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.82,
+        0.82,
+        2.5
+      ],
+      "vox_label1": 83,
+      "vox_label2": 409,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 139.6,
+      "dice_vs_oof": 0.6587,
+      "hub_dice": 0.6587,
+      "hub_n_ref": 83,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0037a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0037",
+      "shape": [
+        512,
+        512,
+        141
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.625,
+        0.625,
+        2.5
+      ],
+      "vox_label1": 1601,
+      "vox_label2": 111,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 1563.5,
+      "dice_vs_oof": 0.9008,
+      "hub_dice": 0.9008,
+      "hub_n_ref": 1601,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0044a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0044",
+      "shape": [
+        512,
+        512,
+        147
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 7901,
+      "vox_label2": 2204,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 9765.3,
+      "dice_vs_oof": 0.951,
+      "hub_dice": 0.951,
+      "hub_n_ref": 7901,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0059a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0059",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 461,
+      "vox_label2": 413,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 569.8,
+      "dice_vs_oof": 0.8282,
+      "hub_dice": 0.8282,
+      "hub_n_ref": 461,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0060a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0060",
+      "shape": [
+        512,
+        512,
+        115
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 3430,
+      "vox_label2": 3005,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 5,
+      "gt_vol_mm3": 4239.3,
+      "dice_vs_oof": 0.7543,
+      "hub_dice": 0.7543,
+      "hub_n_ref": 3430,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0064a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0064",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 9017,
+      "vox_label2": 101,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 13758.9,
+      "dice_vs_oof": 0.9226,
+      "hub_dice": 0.9226,
+      "hub_n_ref": 9017,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0070a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0070",
+      "shape": [
+        512,
+        512,
+        133
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.742,
+        0.742,
+        2.5
+      ],
+      "vox_label1": 122,
+      "vox_label2": 328,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 3,
+      "gt_vol_mm3": 168.0,
+      "dice_vs_oof": 0.8482,
+      "hub_dice": 0.8482,
+      "hub_n_ref": 122,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0073a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0073",
+      "shape": [
+        512,
+        512,
+        131
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 1609,
+      "vox_label2": 3214,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 1988.7,
+      "dice_vs_oof": 0.696,
+      "hub_dice": 0.696,
+      "hub_n_ref": 1609,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0077a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0077",
+      "shape": [
+        512,
+        512,
+        130
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.664,
+        0.664,
+        2.5
+      ],
+      "vox_label1": 4614,
+      "vox_label2": 1652,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 5086.7,
+      "dice_vs_oof": 0.8893,
+      "hub_dice": 0.8893,
+      "hub_n_ref": 4614,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0078a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0078",
+      "shape": [
+        512,
+        512,
+        87
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.65,
+        0.65,
+        3.0
+      ],
+      "vox_label1": 7291,
+      "vox_label2": 957,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 5,
+      "gt_vol_mm3": 9241.3,
+      "dice_vs_oof": 0.917,
+      "hub_dice": 0.917,
+      "hub_n_ref": 7291,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0079a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0079",
+      "shape": [
+        512,
+        512,
+        113
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.698,
+        0.698,
+        3.0
+      ],
+      "vox_label1": 853,
+      "vox_label2": 200,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 1246.8,
+      "dice_vs_oof": 0.8111,
+      "hub_dice": 0.8111,
+      "hub_n_ref": 853,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0082a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0082",
+      "shape": [
+        512,
+        512,
+        242
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        1.25
+      ],
+      "vox_label1": 4580,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 2830.4,
+      "dice_vs_oof": 0.8942,
+      "hub_dice": 0.8942,
+      "hub_n_ref": 4580,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0084a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0084",
+      "shape": [
+        512,
+        512,
+        166
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.705,
+        0.705,
+        2.0
+      ],
+      "vox_label1": 405,
+      "vox_label2": 3756,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 4,
+      "gt_vol_mm3": 402.6,
+      "dice_vs_oof": 0.6994,
+      "hub_dice": 0.6994,
+      "hub_n_ref": 405,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0087a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0087",
+      "shape": [
+        512,
+        512,
+        130
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 3189,
+      "vox_label2": 722,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 3941.5,
+      "dice_vs_oof": 0.8692,
+      "hub_dice": 0.8692,
+      "hub_n_ref": 3189,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0092a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0092",
+      "shape": [
+        512,
+        512,
+        241
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.773,
+        0.773,
+        1.25
+      ],
+      "vox_label1": 757,
+      "vox_label2": 642,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 4,
+      "gt_vol_mm3": 566.1,
+      "dice_vs_oof": 0.7339,
+      "hub_dice": 0.7339,
+      "hub_n_ref": 757,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0093a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0093",
+      "shape": [
+        512,
+        512,
+        125
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.664,
+        0.664,
+        2.5
+      ],
+      "vox_label1": 251,
+      "vox_label2": 953,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 276.7,
+      "dice_vs_oof": 0.8597,
+      "hub_dice": 0.8597,
+      "hub_n_ref": 251,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0095a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0095",
+      "shape": [
+        512,
+        512,
+        343
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.6,
+        0.6,
+        1.0
+      ],
+      "vox_label1": 10541,
+      "vox_label2": 2440,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 3789.8,
+      "dice_vs_oof": 0.8819,
+      "hub_dice": 0.8819,
+      "hub_n_ref": 10541,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0097a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0097",
+      "shape": [
+        512,
+        512,
+        245
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.834,
+        0.834,
+        1.25
+      ],
+      "vox_label1": 314,
+      "vox_label2": 1524,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 273.0,
+      "dice_vs_oof": 0.0,
+      "hub_dice": 0.0,
+      "hub_n_ref": 314,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0106a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0106",
+      "shape": [
+        512,
+        512,
+        158
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.698,
+        0.698,
+        2.0
+      ],
+      "vox_label1": 290,
+      "vox_label2": 4110,
+      "pct_ignore": 0.01,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 282.6,
+      "dice_vs_oof": 0.7334,
+      "hub_dice": 0.7334,
+      "hub_n_ref": 290,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0108a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0108",
+      "shape": [
+        512,
+        512,
+        143
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.703,
+        0.703,
+        2.5
+      ],
+      "vox_label1": 1597,
+      "vox_label2": 480,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 1973.8,
+      "dice_vs_oof": 0.8909,
+      "hub_dice": 0.8909,
+      "hub_n_ref": 1597,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0109a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0109",
+      "shape": [
+        512,
+        512,
+        223
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        1.25
+      ],
+      "vox_label1": 939,
+      "vox_label2": 145,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 716.4,
+      "dice_vs_oof": 0.9226,
+      "hub_dice": 0.9226,
+      "hub_n_ref": 939,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0117a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0117",
+      "shape": [
+        512,
+        512,
+        122
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.65,
+        0.65,
+        3.0
+      ],
+      "vox_label1": 281,
+      "vox_label2": 165,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 356.2,
+      "dice_vs_oof": 0.5393,
+      "hub_dice": 0.5393,
+      "hub_n_ref": 281,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0119a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0119",
+      "shape": [
+        512,
+        512,
+        345
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.541,
+        0.541,
+        1.0
+      ],
+      "vox_label1": 2894,
+      "vox_label2": 1702,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 847.1,
+      "dice_vs_oof": 0.8871,
+      "hub_dice": 0.8871,
+      "hub_n_ref": 2894,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0122a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0122",
+      "shape": [
+        512,
+        512,
+        119
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.742,
+        0.742,
+        2.5
+      ],
+      "vox_label1": 96,
+      "vox_label2": 0,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 1,
+      "gt_vol_mm3": 132.2,
+      "dice_vs_oof": 0.9286,
+      "hub_dice": 0.9286,
+      "hub_n_ref": 96,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0125a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0125",
+      "shape": [
+        512,
+        512,
+        238
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.898,
+        0.898,
+        1.25
+      ],
+      "vox_label1": 82,
+      "vox_label2": 1589,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 82.7,
+      "dice_vs_oof": 0.729,
+      "hub_dice": 0.729,
+      "hub_n_ref": 82,
+      "dice_diff_vs_hub": 0.0
+    },
+    {
+      "case": "lidc_0126a",
+      "fold": 4,
+      "patient_id": "LIDC-IDRI-0126",
+      "shape": [
+        512,
+        512,
+        137
+      ],
+      "shape_ok": true,
+      "affine_maxdiff": 0.0,
+      "spacing": [
+        0.781,
+        0.781,
+        2.5
+      ],
+      "vox_label1": 132,
+      "vox_label2": 112,
+      "pct_ignore": 0.0,
+      "n_nodule_components": 2,
+      "gt_vol_mm3": 201.4,
+      "dice_vs_oof": 0.8591,
+      "hub_dice": 0.8591,
+      "hub_n_ref": 132,
+      "dice_diff_vs_hub": 0.0
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+EVAL_DONE casos=150 GT=358 TP=315 FN=43 FP=228 sens_lesion=0.8798882681564246 sens_paciente=0.9782608695652174 FP/scan=1.52 dice_valid=0.6970636477482635 bandas={'<=6mm': 0.803030303030303, '6-10mm': 0.9083333333333333, '>10mm': 0.9433962264150944} -> /workspace/metrics_hub_oof.json
